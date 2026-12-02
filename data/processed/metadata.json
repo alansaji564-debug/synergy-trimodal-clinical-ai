@@ -1,0 +1,1444 @@
+{
+  "drugs": [
+    {
+      "id": 0,
+      "name": "Pralatrexate",
+      "smiles": "C#CCC(Cc1cnc2nc(N)nc(N)c2n1)c1ccc(C(=O)NC(CCC(=O)O)C(=O)O)cc1"
+    },
+    {
+      "id": 1,
+      "name": "Erlotinib",
+      "smiles": "C#Cc1cccc(Nc2ncnc3cc(OCCOC)c(OCCOC)cc23)c1"
+    },
+    {
+      "id": 2,
+      "name": "Compound-03 (C=C(c1ccc(C(=O)O)c...)",
+      "smiles": "C=C(c1ccc(C(=O)O)cc1)c1cc2c(cc1C)C(C)(C)CCC2(C)C"
+    },
+    {
+      "id": 3,
+      "name": "Compound-04 (CC(=Cc1csc(C)n1)C1...)",
+      "smiles": "CC(=Cc1csc(C)n1)C1CC2OC2(C)CCCC(C)C(O)C(C)C(=O)C(C)(C)C(O)CC(=O)N1"
+    },
+    {
+      "id": 4,
+      "name": "Compound-05 (CC(=O)Nc1cccc(-n2c...)",
+      "smiles": "CC(=O)Nc1cccc(-n2c(=O)n(C3CC3)c(=O)c3c(Nc4ccc(I)cc4F)n(C)c(=O)c(C)c32)c1"
+    },
+    {
+      "id": 5,
+      "name": "Compound-06 (CC(=O)OC1C(=O)C2(C...)",
+      "smiles": "CC(=O)OC1C(=O)C2(C)C(O)CC3OCC3(OC(C)=O)C2C(OC(=O)c2ccccc2)C2(O)CC(OC(=O)C(O)C(NC(=O)c3ccccc3)c3ccccc3)C(C)=C1C2(C)C"
+    },
+    {
+      "id": 6,
+      "name": "Palbociclib",
+      "smiles": "CC(=O)c1c(C)c2cnc(Nc3ccc(N4CCNCC4)cn3)nc2n(C2CCCC2)c1=O"
+    },
+    {
+      "id": 7,
+      "name": "Compound-08 (CC(C)(C#N)c1cc(Cn2...)",
+      "smiles": "CC(C)(C#N)c1cc(Cn2cncn2)cc(C(C)(C)C#N)c1"
+    },
+    {
+      "id": 8,
+      "name": "Compound-09 (CC(C)C1=CC(=C2NNC(...)",
+      "smiles": "CC(C)C1=CC(=C2NNC(=O)N2c2ccc3c(ccn3C)c2)C(=O)C=C1O"
+    },
+    {
+      "id": 9,
+      "name": "Compound-10 (CC(C)CC(NC(=O)C(CC...)",
+      "smiles": "CC(C)CC(NC(=O)C(CCc1ccccc1)NC(=O)CN1CCOCC1)C(=O)NC(Cc1ccccc1)C(=O)NC(CC(C)C)C(=O)C1(C)CO1"
+    },
+    {
+      "id": 10,
+      "name": "Bortezomib",
+      "smiles": "CC(C)CC(NC(=O)C(Cc1ccccc1)NC(=O)c1cnccn1)B(O)O"
+    },
+    {
+      "id": 11,
+      "name": "Compound-12 (CC(C)Cn1cnc2c(N)nc...)",
+      "smiles": "CC(C)Cn1cnc2c(N)nc3ccccc3c21"
+    },
+    {
+      "id": 12,
+      "name": "Crizotinib",
+      "smiles": "CC(Oc1cc(-c2cnn(C3CCNCC3)c2)cnc1N)c1c(Cl)ccc(F)c1Cl"
+    },
+    {
+      "id": 13,
+      "name": "Compound-14 (CC1(C(=O)Nc2ccc(F)...)",
+      "smiles": "CC1(C(=O)Nc2ccc(F)nc2)CCCN1c1nc(Nc2cc(C3CC3)[nH]n2)c2cccn2n1"
+    },
+    {
+      "id": 14,
+      "name": "Compound-15 (CC1(C)CCC(c2ccc(Cl...)",
+      "smiles": "CC1(C)CCC(c2ccc(Cl)cc2)=C(CN2CCN(c3ccc(C(=O)NS(=O)(=O)c4ccc(NC(CCN5CCOCC5)CSc5ccccc5)c(S(=O)(=O)C(F)(F)F)c4)cc3)CC2)C1"
+    },
+    {
+      "id": 15,
+      "name": "Compound-16 (CC1(COc2ccc3c(c2)n...)",
+      "smiles": "CC1(COc2ccc3c(c2)ncn3-c2ccc3cccc(N4CCC(N)CC4)c3n2)COC1"
+    },
+    {
+      "id": 16,
+      "name": "Miransertib",
+      "smiles": "CC1(O)CC(c2nc(-c3ccc4ccc(-c5ccccc5)nc4c3)c3c(N)nccn23)C1"
+    },
+    {
+      "id": 17,
+      "name": "Compound-18 (CCC(CC#N)OC(=O)NC(...)",
+      "smiles": "CCC(CC#N)OC(=O)NC(C)c1cccc(NC(=O)Nc2ccc(-c3cnco3)c(OC)c2)c1"
+    },
+    {
+      "id": 18,
+      "name": "Idelalisib",
+      "smiles": "CCC(Nc1ncnc2nc[nH]c12)c1nc2cccc(F)c2c(=O)n1-c1ccccc1"
+    },
+    {
+      "id": 19,
+      "name": "Compound-20 (CCC1(O)C(=O)OCc2c1...)",
+      "smiles": "CCC1(O)C(=O)OCc2c1cc1n(c2=O)Cc2cc3c(CN(C)C)c(O)ccc3nc2-1"
+    },
+    {
+      "id": 20,
+      "name": "Compound-21 (CCC1(O)C(=O)OCc2c1...)",
+      "smiles": "CCC1(O)C(=O)OCc2c1cc1n(c2=O)Cc2cc3ccccc3nc2-1"
+    },
+    {
+      "id": 21,
+      "name": "Compound-22 (CCC1(O)CC2CN(CCc3c...)",
+      "smiles": "CCC1(O)CC2CN(CCc3c([nH]c4ccccc34)C(C(=O)OC)(c3cc4c(cc3OC)N(C)C3C(O)(C(=O)OC)C(OC(C)=O)C5(CC)C=CCN6CCC43C65)C2)C1"
+    },
+    {
+      "id": 22,
+      "name": "Compound-23 (CCC1(O)CC2CN(CCc3c...)",
+      "smiles": "CCC1(O)CC2CN(CCc3c([nH]c4ccccc34)C(C(=O)OC)(c3cc4c(cc3OC)N(C=O)C3C(O)(C(=O)OC)C(OC(C)=O)C5(CC)C=CCN6CCC43C65)C2)C1"
+    },
+    {
+      "id": 23,
+      "name": "Compound-24 (CCC1=CC2CN(C1)Cc1c...)",
+      "smiles": "CCC1=CC2CN(C1)Cc1c([nH]c3ccccc13)C(C(=O)OC)(c1cc3c(cc1OC)N(C)C1C(O)(C(=O)OC)C(OC(C)=O)C4(CC)C=CCN5CCC31C54)C2"
+    },
+    {
+      "id": 24,
+      "name": "Compound-25 (CCCCCCCCCCCC1=C(O)...)",
+      "smiles": "CCCCCCCCCCCC1=C(O)C(=O)C=C(O)C1=O"
+    },
+    {
+      "id": 25,
+      "name": "Vemurafenib",
+      "smiles": "CCCS(=O)(=O)Nc1ccc(F)c(C(=O)c2c[nH]c3ncc(-c4ccc(Cl)cc4)cc23)c1F"
+    },
+    {
+      "id": 26,
+      "name": "Compound-27 (CCCS(=O)(=O)Nc1ccc...)",
+      "smiles": "CCCS(=O)(=O)Nc1ccc(F)c(C(=O)c2c[nH]c3ncc(Cl)cc23)c1F"
+    },
+    {
+      "id": 27,
+      "name": "Compound-28 (CCN(CC)C(=S)SSC(=S...)",
+      "smiles": "CCN(CC)C(=S)SSC(=S)N(CC)CC"
+    },
+    {
+      "id": 28,
+      "name": "Compound-29 (CN(C)NN=C1N=CN=C1C...)",
+      "smiles": "CN(C)NN=C1N=CN=C1C(N)=O"
+    },
+    {
+      "id": 29,
+      "name": "Compound-30 (CN(Cc1cnc2nc(N)nc(...)",
+      "smiles": "CN(Cc1cnc2nc(N)nc(N)c2n1)c1ccc(C(=O)NC(CCC(=O)O)C(=O)O)cc1"
+    },
+    {
+      "id": 30,
+      "name": "Elesclomol",
+      "smiles": "CN(NC(=O)CC(=O)NN(C)C(=S)c1ccccc1)C(=S)c1ccccc1"
+    },
+    {
+      "id": 31,
+      "name": "Compound-32 (CN1CCN(CCOc2cc(OC3...)",
+      "smiles": "CN1CCN(CCOc2cc(OC3CCOCC3)c3c(Nc4c(Cl)ccc5c4OCO5)ncnc3c2)CC1"
+    },
+    {
+      "id": 32,
+      "name": "Compound-33 (CN1CCN(c2ccc3c(c2)...)",
+      "smiles": "CN1CCN(c2ccc3c(c2)NC(=C2C(=O)N=c4cccc(F)c4=C2N)N3)CC1"
+    },
+    {
+      "id": 33,
+      "name": "Sorafenib",
+      "smiles": "CNC(=O)c1cc(Oc2ccc(NC(=O)Nc3ccc(Cl)c(C(F)(F)F)c3)cc2)ccn1"
+    },
+    {
+      "id": 34,
+      "name": "Compound-35 (COC(=O)c1ccc2c(c1)...)",
+      "smiles": "COC(=O)c1ccc2c(c1)NC(=O)/C2=C(\\Nc1ccc(N(C)C(=O)CN2CCN(C)CC2)cc1)c1ccccc1"
+    },
+    {
+      "id": 35,
+      "name": "Compound-36 (COC1C(=O)C2(C)C(OC...)",
+      "smiles": "COC1C(=O)C2(C)C(OC)CC3OCC3(OC(C)=O)C2C(OC(=O)c2ccccc2)C2(O)CC(OC(=O)C(O)C(NC(=O)OC(C)(C)C)c3ccccc3)C(C)=C1C2(C)C"
+    },
+    {
+      "id": 36,
+      "name": "Compound-37 (COc1cc2c(Nc3ccc(Br...)",
+      "smiles": "COc1cc2c(Nc3ccc(Br)cc3F)ncnc2cc1OCC1CCN(C)CC1"
+    },
+    {
+      "id": 37,
+      "name": "Compound-38 (COc1cc2c(Oc3ccc4[n...)",
+      "smiles": "COc1cc2c(Oc3ccc4[nH]c(C)cc4c3F)ncnc2cc1OCCCN1CCCC1"
+    },
+    {
+      "id": 38,
+      "name": "Compound-39 (COc1cc2c(c(OC)c1OC...)",
+      "smiles": "COc1cc2c(c(OC)c1OC)-c1ccc(OC)c(=O)cc1C(NC(C)=O)CC2"
+    },
+    {
+      "id": 39,
+      "name": "Cabozantinib",
+      "smiles": "COc1cc2nccc(Oc3ccc(NC(=O)C4(C(=O)Nc5ccc(F)cc5)CC4)cc3)c2cc1OC"
+    },
+    {
+      "id": 40,
+      "name": "Compound-41 (COc1cc2nccc(Oc3ccc...)",
+      "smiles": "COc1cc2nccc(Oc3ccc(NC(=O)NC4CC4)c(Cl)c3)c2cc1C(N)=O"
+    },
+    {
+      "id": 41,
+      "name": "Gefitinib",
+      "smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1"
+    },
+    {
+      "id": 42,
+      "name": "Compound-43 (COc1ccc(-c2cc3c(C)...)",
+      "smiles": "COc1ccc(-c2cc3c(C)nc(N)nc3n(C3CCC(OCCO)CC3)c2=O)cn1"
+    },
+    {
+      "id": 43,
+      "name": "AZD8055",
+      "smiles": "COc1ccc(-c2ccc3c(N4CCOCC4)nc(N4CC(C)OC(C)C4)nc3n2)cc1CO"
+    },
+    {
+      "id": 44,
+      "name": "Compound-45 (COc1nc(N)nc2c1ncn2...)",
+      "smiles": "COc1nc(N)nc2c1ncn2C1OC(CO)C(O)C1O"
+    },
+    {
+      "id": 45,
+      "name": "Lapatinib",
+      "smiles": "CS(=O)(=O)CCNCc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1"
+    },
+    {
+      "id": 46,
+      "name": "Compound-47 (CS(=O)(=O)OCCCCOS(...)",
+      "smiles": "CS(=O)(=O)OCCCCOS(C)(=O)=O"
+    },
+    {
+      "id": 47,
+      "name": "Compound-48 (CS(=O)(=O)c1ccc(C(...)",
+      "smiles": "CS(=O)(=O)c1ccc(C(=O)Nc2ccc(Cl)c(-c3ccccn3)c2)c(Cl)c1"
+    },
+    {
+      "id": 48,
+      "name": "Compound-49 (C[C@H]1C[C@H](C)C(...)",
+      "smiles": "C[C@H]1C[C@H](C)C(=O)[C@H]([C@H](O)CC2CC(=O)NC(=O)C2)C1"
+    },
+    {
+      "id": 49,
+      "name": "Compound-50 (C[C@]12O[C@H](C[C@...)",
+      "smiles": "C[C@]12O[C@H](C[C@]1(O)CO)n1c3ccccc3c3c4c(c5c6ccccc6n2c5c31)CNC4=O"
+    },
+    {
+      "id": 50,
+      "name": "Compound-51 (Cc1cc(Nc2cc(N3CCN(...)",
+      "smiles": "Cc1cc(Nc2cc(N3CCN(C)CC3)nc(Sc3ccc(NC(=O)C4CC4)cc3)n2)n[nH]1"
+    },
+    {
+      "id": 51,
+      "name": "Compound-52 (Cc1ccc(C(=O)N(CCCN...)",
+      "smiles": "Cc1ccc(C(=O)N(CCCN)C(c2nc3cc(Cl)ccc3c(=O)n2Cc2ccccc2)C(C)C)cc1"
+    },
+    {
+      "id": 52,
+      "name": "Compound-53 (Cc1ccc(C(=O)Nc2ccc...)",
+      "smiles": "Cc1ccc(C(=O)Nc2ccc(CN3CCN(C)CC3)c(C(F)(F)F)c2)cc1C#Cc1cnc2cccnn12"
+    },
+    {
+      "id": 53,
+      "name": "Imatinib",
+      "smiles": "Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1"
+    },
+    {
+      "id": 54,
+      "name": "Compound-55 (Cc1ccc(Nc2nccc(N(C...)",
+      "smiles": "Cc1ccc(Nc2nccc(N(C)c3ccc4c(C)n(C)nc4c3)n2)cc1S(N)(=O)=O"
+    },
+    {
+      "id": 55,
+      "name": "Compound-56 (Cc1cccc(-c2[nH]c(C...)",
+      "smiles": "Cc1cccc(-c2[nH]c(C(C)(C)C)nc2-c2ccc3c(c2)OCO3)n1"
+    },
+    {
+      "id": 56,
+      "name": "Compound-57 (Cc1cn(-c2cc(NC(=O)...)",
+      "smiles": "Cc1cn(-c2cc(NC(=O)c3ccc(C)c(Nc4nccc(-c5cccnc5)n4)c3)cc(C(F)(F)F)c2)cn1"
+    },
+    {
+      "id": 57,
+      "name": "Compound-58 (Cc1cnc(-c2cnc(NCCN...)",
+      "smiles": "Cc1cnc(-c2cnc(NCCNc3ccc(C#N)cn3)nc2-c2ccc(Cl)cc2Cl)[nH]1"
+    },
+    {
+      "id": 58,
+      "name": "Dasatinib",
+      "smiles": "Cc1nc(Nc2ncc(C(=O)Nc3c(C)cccc3Cl)s2)cc(N2CCN(CCO)CC2)n1"
+    },
+    {
+      "id": 59,
+      "name": "Compound-60 (Cn1c(CCCC(=O)O)nc2...)",
+      "smiles": "Cn1c(CCCC(=O)O)nc2cc(N(CCCl)CCCl)ccc21"
+    },
+    {
+      "id": 60,
+      "name": "Compound-61 (Cn1cnc2c(F)c(Nc3cc...)",
+      "smiles": "Cn1cnc2c(F)c(Nc3ccc(Br)cc3Cl)c(C(=O)NOCCO)cc21"
+    },
+    {
+      "id": 61,
+      "name": "Tipifarnib",
+      "smiles": "Cn1cncc1C(N)(c1ccc(Cl)cc1)c1ccc2c(c1)c(-c1cccc(Cl)c1)cc(=O)n2C"
+    },
+    {
+      "id": 62,
+      "name": "Compound-63 (Cn1nnc2c(C(N)=O)nc...)",
+      "smiles": "Cn1nnc2c(C(N)=O)ncn2c1=O"
+    },
+    {
+      "id": 63,
+      "name": "Compound-64 (N#CCC(C1CCCC1)n1cc...)",
+      "smiles": "N#CCC(C1CCCC1)n1cc(-c2ncnc3[nH]ccc23)cn1"
+    },
+    {
+      "id": 64,
+      "name": "Compound-65 (N#Cc1ccc(C(c2ccc(C...)",
+      "smiles": "N#Cc1ccc(C(c2ccc(C#N)cc2)n2cncn2)cc1"
+    },
+    {
+      "id": 65,
+      "name": "Compound-66 (NC(=O)N1CCC(CC(=O)...)",
+      "smiles": "NC(=O)N1CCC(CC(=O)N2CCC(C3c4ncc(Br)cc4CCc4cc(Cl)cc(Br)c43)CC2)CC1"
+    },
+    {
+      "id": 66,
+      "name": "Compound-67 (NC(=O)NO...)",
+      "smiles": "NC(=O)NO"
+    },
+    {
+      "id": 67,
+      "name": "Compound-68 (NC(=O)c1ccc(N(C(N)...)",
+      "smiles": "NC(=O)c1ccc(N(C(N)=O)c2c(F)cccc2F)nc1-c1ccc(F)cc1F"
+    },
+    {
+      "id": 68,
+      "name": "Compound-69 (NC(=O)c1nc(F)c[nH]...)",
+      "smiles": "NC(=O)c1nc(F)c[nH]c1=O"
+    },
+    {
+      "id": 69,
+      "name": "MK-2206",
+      "smiles": "NC1(c2ccc(-c3nc4ccn5c(=O)[nH]nc5c4cc3-c3ccccc3)cc2)CCC1"
+    },
+    {
+      "id": 70,
+      "name": "Compound-71 (Nc1cccc2c1CN(C1CCC...)",
+      "smiles": "Nc1cccc2c1CN(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "id": 71,
+      "name": "Compound-72 (Nc1ccccc1NC(=O)c1c...)",
+      "smiles": "Nc1ccccc1NC(=O)c1ccc(CNC(=O)OCc2cccnc2)cc1"
+    },
+    {
+      "id": 72,
+      "name": "Compound-73 (Nc1ccn(C2OC(CO)C(O...)",
+      "smiles": "Nc1ccn(C2OC(CO)C(O)C2(F)F)c(=O)n1"
+    },
+    {
+      "id": 73,
+      "name": "Compound-74 (Nc1nc(F)nc2c1ncn2C...)",
+      "smiles": "Nc1nc(F)nc2c1ncn2C1OC(CO)C(O)C1O"
+    },
+    {
+      "id": 74,
+      "name": "Compound-75 (Nc1ncn(C2CC(O)C(CO...)",
+      "smiles": "Nc1ncn(C2CC(O)C(CO)O2)c(=O)n1"
+    },
+    {
+      "id": 75,
+      "name": "Vorinostat",
+      "smiles": "O=C(CCCCCCC(=O)Nc1ccccc1)NO"
+    },
+    {
+      "id": 76,
+      "name": "Compound-77 (O=C(Nc1cccc(Cl)c1)...)",
+      "smiles": "O=C(Nc1cccc(Cl)c1)Nc1ncc(CCNc2ncnc3ccsc23)s1"
+    },
+    {
+      "id": 77,
+      "name": "Compound-78 (O=C(O)C1(Cc2cccc(N...)",
+      "smiles": "O=C(O)C1(Cc2cccc(Nc3nccs3)n2)CCC(Oc2cccc(Cl)c2F)CC1"
+    },
+    {
+      "id": 78,
+      "name": "Compound-79 (O=C(O)CCCc1ccc(N(C...)",
+      "smiles": "O=C(O)CCCc1ccc(N(CCCl)CCCl)cc1"
+    },
+    {
+      "id": 79,
+      "name": "Compound-80 (O=C(c1cc(Cc2n[nH]c...)",
+      "smiles": "O=C(c1cc(Cc2n[nH]c(=O)c3ccccc23)ccc1F)N1CCN(C(=O)C2CC2)CC1"
+    },
+    {
+      "id": 80,
+      "name": "Compound-81 (O=C(c1ccc(OCCN2CCC...)",
+      "smiles": "O=C(c1ccc(OCCN2CCCCC2)cc1)c1c(-c2ccc(O)cc2)sc2cc(O)ccc12"
+    },
+    {
+      "id": 81,
+      "name": "Compound-82 (O=C1c2c(O)ccc(O)c2...)",
+      "smiles": "O=C1c2c(O)ccc(O)c2C(=O)c2c(NCCNCCO)ccc(NCCNCCO)c21"
+    },
+    {
+      "id": 82,
+      "name": "Compound-83 (O=NN(CCCl)C(=O)NCC...)",
+      "smiles": "O=NN(CCCl)C(=O)NCCCl"
+    },
+    {
+      "id": 83,
+      "name": "Compound-84 (O=P1(N(CCCl)CCCl)N...)",
+      "smiles": "O=P1(N(CCCl)CCCl)NCCCO1"
+    },
+    {
+      "id": 84,
+      "name": "SB-590885",
+      "smiles": "OCCn1cc(-c2ccc3c(c2)CCC3=NO)c(-c2ccncc2)n1"
+    },
+    {
+      "id": 85,
+      "name": "Compound-86 (Oc1cccc(-c2nc(N3CC...)",
+      "smiles": "Oc1cccc(-c2nc(N3CCOCC3)c3oc4ncccc4c3n2)c1"
+    }
+  ],
+  "cells": [
+    {
+      "id": 0,
+      "depmap_id": "ACH-000001",
+      "name": "OVCAR3",
+      "tissue": "Ovary"
+    },
+    {
+      "id": 1,
+      "depmap_id": "ACH-000007",
+      "name": "LS513",
+      "tissue": "Large_Intestine"
+    },
+    {
+      "id": 2,
+      "depmap_id": "ACH-000008",
+      "name": "A101D",
+      "tissue": "Skin"
+    },
+    {
+      "id": 3,
+      "depmap_id": "ACH-000017",
+      "name": "SK-BR-3",
+      "tissue": "Breast"
+    },
+    {
+      "id": 4,
+      "depmap_id": "ACH-000018",
+      "name": "T24",
+      "tissue": "Urinary_Tract"
+    },
+    {
+      "id": 5,
+      "depmap_id": "ACH-000019",
+      "name": "MCF7",
+      "tissue": "Breast"
+    },
+    {
+      "id": 6,
+      "depmap_id": "ACH-000028",
+      "name": "KPL1",
+      "tissue": "Breast"
+    },
+    {
+      "id": 7,
+      "depmap_id": "ACH-000035",
+      "name": "NCIH1650",
+      "tissue": "Lung"
+    },
+    {
+      "id": 8,
+      "depmap_id": "ACH-000046",
+      "name": "ACHN",
+      "tissue": "Kidney"
+    },
+    {
+      "id": 9,
+      "depmap_id": "ACH-000090",
+      "name": "PC-3",
+      "tissue": "Prostate"
+    },
+    {
+      "id": 10,
+      "depmap_id": "ACH-000097",
+      "name": "ZR751",
+      "tissue": "Breast"
+    },
+    {
+      "id": 11,
+      "depmap_id": "ACH-000111",
+      "name": "HCC1187",
+      "tissue": "Breast"
+    },
+    {
+      "id": 12,
+      "depmap_id": "ACH-000115",
+      "name": "VCAP",
+      "tissue": "Prostate"
+    },
+    {
+      "id": 13,
+      "depmap_id": "ACH-000147",
+      "name": "T-47D",
+      "tissue": "Breast"
+    },
+    {
+      "id": 14,
+      "depmap_id": "ACH-000148",
+      "name": "HS 578T",
+      "tissue": "Breast"
+    },
+    {
+      "id": 15,
+      "depmap_id": "ACH-000164",
+      "name": "PANC-1",
+      "tissue": "Pancreas"
+    },
+    {
+      "id": 16,
+      "depmap_id": "ACH-000169",
+      "name": "RD",
+      "tissue": "Soft_Tissue"
+    },
+    {
+      "id": 17,
+      "depmap_id": "ACH-000212",
+      "name": "CAL-120",
+      "tissue": "Breast"
+    },
+    {
+      "id": 18,
+      "depmap_id": "ACH-000219",
+      "name": "A375",
+      "tissue": "Skin"
+    },
+    {
+      "id": 19,
+      "depmap_id": "ACH-000223",
+      "name": "HCC1937",
+      "tissue": "Breast"
+    },
+    {
+      "id": 20,
+      "depmap_id": "ACH-000232",
+      "name": "U251",
+      "tissue": "Central_Nervous_System"
+    },
+    {
+      "id": 21,
+      "depmap_id": "ACH-000242",
+      "name": "RT-4",
+      "tissue": "Urinary_Tract"
+    },
+    {
+      "id": 22,
+      "depmap_id": "ACH-000258",
+      "name": "DU4475",
+      "tissue": "Breast"
+    },
+    {
+      "id": 23,
+      "depmap_id": "ACH-000264",
+      "name": "Calu-6",
+      "tissue": "Lung"
+    },
+    {
+      "id": 24,
+      "depmap_id": "ACH-000267",
+      "name": "HDLM-2",
+      "tissue": "Haematopoietic_And_Lymphoid_Tissue"
+    },
+    {
+      "id": 25,
+      "depmap_id": "ACH-000273",
+      "name": "SF-539",
+      "tissue": "Central_Nervous_System"
+    },
+    {
+      "id": 26,
+      "depmap_id": "ACH-000276",
+      "name": "HCC38",
+      "tissue": "Breast"
+    },
+    {
+      "id": 27,
+      "depmap_id": "ACH-000277",
+      "name": "HCC1419",
+      "tissue": "Breast"
+    },
+    {
+      "id": 28,
+      "depmap_id": "ACH-000288",
+      "name": "BT-549",
+      "tissue": "Breast"
+    },
+    {
+      "id": 29,
+      "depmap_id": "ACH-000291",
+      "name": "OV90",
+      "tissue": "Ovary"
+    },
+    {
+      "id": 30,
+      "depmap_id": "ACH-000304",
+      "name": "WM115",
+      "tissue": "Skin"
+    },
+    {
+      "id": 31,
+      "depmap_id": "ACH-000311",
+      "name": "NCIH2122",
+      "tissue": "Lung"
+    },
+    {
+      "id": 32,
+      "depmap_id": "ACH-000322",
+      "name": "HT144",
+      "tissue": "Skin"
+    },
+    {
+      "id": 33,
+      "depmap_id": "ACH-000335",
+      "name": "MSTO",
+      "tissue": "Pleura"
+    },
+    {
+      "id": 34,
+      "depmap_id": "ACH-000337",
+      "name": "NCI-H3122",
+      "tissue": "Lung"
+    },
+    {
+      "id": 35,
+      "depmap_id": "ACH-000338",
+      "name": "SR",
+      "tissue": "Haematopoietic_And_Lymphoid_Tissue"
+    },
+    {
+      "id": 36,
+      "depmap_id": "ACH-000343",
+      "name": "NCI-H522",
+      "tissue": "Lung"
+    },
+    {
+      "id": 37,
+      "depmap_id": "ACH-000348",
+      "name": "RPMI7951",
+      "tissue": "Skin"
+    },
+    {
+      "id": 38,
+      "depmap_id": "ACH-000349",
+      "name": "HCC1500",
+      "tissue": "Breast"
+    },
+    {
+      "id": 39,
+      "depmap_id": "ACH-000352",
+      "name": "HCC1428",
+      "tissue": "Breast"
+    },
+    {
+      "id": 40,
+      "depmap_id": "ACH-000367",
+      "name": "NCI-H226",
+      "tissue": "Lung"
+    },
+    {
+      "id": 41,
+      "depmap_id": "ACH-000374",
+      "name": "HCC1143",
+      "tissue": "Breast"
+    },
+    {
+      "id": 42,
+      "depmap_id": "ACH-000376",
+      "name": "SF-295",
+      "tissue": "Central_Nervous_System"
+    },
+    {
+      "id": 43,
+      "depmap_id": "ACH-000384",
+      "name": "SW780",
+      "tissue": "Urinary_Tract"
+    },
+    {
+      "id": 44,
+      "depmap_id": "ACH-000392",
+      "name": "Calu-3",
+      "tissue": "Lung"
+    },
+    {
+      "id": 45,
+      "depmap_id": "ACH-000395",
+      "name": "NCIH520",
+      "tissue": "Lung"
+    },
+    {
+      "id": 46,
+      "depmap_id": "ACH-000396",
+      "name": "J82",
+      "tissue": "Urinary_Tract"
+    },
+    {
+      "id": 47,
+      "depmap_id": "ACH-000401",
+      "name": "COLO 800",
+      "tissue": "Skin"
+    },
+    {
+      "id": 48,
+      "depmap_id": "ACH-000403",
+      "name": "NCI-H747",
+      "tissue": "Large_Intestine"
+    },
+    {
+      "id": 49,
+      "depmap_id": "ACH-000416",
+      "name": "NCI-H838",
+      "tissue": "Lung"
+    },
+    {
+      "id": 50,
+      "depmap_id": "ACH-000421",
+      "name": "SW837",
+      "tissue": "Large_Intestine"
+    },
+    {
+      "id": 51,
+      "depmap_id": "ACH-000424",
+      "name": "TC-71",
+      "tissue": "Bone"
+    },
+    {
+      "id": 52,
+      "depmap_id": "ACH-000425",
+      "name": "UACC62",
+      "tissue": "Skin"
+    },
+    {
+      "id": 53,
+      "depmap_id": "ACH-000428",
+      "name": "UO-31",
+      "tissue": "Kidney"
+    },
+    {
+      "id": 54,
+      "depmap_id": "ACH-000433",
+      "name": "CAKI-1",
+      "tissue": "Kidney"
+    },
+    {
+      "id": 55,
+      "depmap_id": "ACH-000447",
+      "name": "NCI-H2228",
+      "tissue": "Lung"
+    },
+    {
+      "id": 56,
+      "depmap_id": "ACH-000450",
+      "name": "Mel Ho",
+      "tissue": "Skin"
+    },
+    {
+      "id": 57,
+      "depmap_id": "ACH-000451",
+      "name": "NCI-H2085",
+      "tissue": "Lung"
+    },
+    {
+      "id": 58,
+      "depmap_id": "ACH-000463",
+      "name": "NCI-H460",
+      "tissue": "Lung"
+    },
+    {
+      "id": 59,
+      "depmap_id": "ACH-000473",
+      "name": "RT-112",
+      "tissue": "Urinary_Tract"
+    },
+    {
+      "id": 60,
+      "depmap_id": "ACH-000477",
+      "name": "MALME-3M",
+      "tissue": "Skin"
+    },
+    {
+      "id": 61,
+      "depmap_id": "ACH-000480",
+      "name": "Huh-7",
+      "tissue": "Liver"
+    },
+    {
+      "id": 62,
+      "depmap_id": "ACH-000481",
+      "name": "NCI-H2170",
+      "tissue": "Lung"
+    },
+    {
+      "id": 63,
+      "depmap_id": "ACH-000486",
+      "name": "KU-19-19",
+      "tissue": "Urinary_Tract"
+    },
+    {
+      "id": 64,
+      "depmap_id": "ACH-000499",
+      "name": "EW-8",
+      "tissue": "Bone"
+    },
+    {
+      "id": 65,
+      "depmap_id": "ACH-000504",
+      "name": "SNB-75",
+      "tissue": "Central_Nervous_System"
+    },
+    {
+      "id": 66,
+      "depmap_id": "ACH-000510",
+      "name": "NCI-H1299",
+      "tissue": "Lung"
+    },
+    {
+      "id": 67,
+      "depmap_id": "ACH-000511",
+      "name": "Calu-1",
+      "tissue": "Lung"
+    },
+    {
+      "id": 68,
+      "depmap_id": "ACH-000522",
+      "name": "UM-UC-3",
+      "tissue": "Urinary_Tract"
+    },
+    {
+      "id": 69,
+      "depmap_id": "ACH-000530",
+      "name": "DMS 114",
+      "tissue": "Lung"
+    },
+    {
+      "id": 70,
+      "depmap_id": "ACH-000536",
+      "name": "BT-20",
+      "tissue": "Breast"
+    },
+    {
+      "id": 71,
+      "depmap_id": "ACH-000545",
+      "name": "VM-CUB-1",
+      "tissue": "Urinary_Tract"
+    },
+    {
+      "id": 72,
+      "depmap_id": "ACH-000547",
+      "name": "HT-1197",
+      "tissue": "Urinary_Tract"
+    },
+    {
+      "id": 73,
+      "depmap_id": "ACH-000551",
+      "name": "K-562",
+      "tissue": "Haematopoietic_And_Lymphoid_Tissue"
+    },
+    {
+      "id": 74,
+      "depmap_id": "ACH-000552",
+      "name": "HT29",
+      "tissue": "Large_Intestine"
+    },
+    {
+      "id": 75,
+      "depmap_id": "ACH-000555",
+      "name": "A498",
+      "tissue": "Kidney"
+    },
+    {
+      "id": 76,
+      "depmap_id": "ACH-000568",
+      "name": "UACC-812",
+      "tissue": "Breast"
+    },
+    {
+      "id": 77,
+      "depmap_id": "ACH-000572",
+      "name": "G-361",
+      "tissue": "Skin"
+    },
+    {
+      "id": 78,
+      "depmap_id": "ACH-000573",
+      "name": "MDAMB436",
+      "tissue": "Breast"
+    },
+    {
+      "id": 79,
+      "depmap_id": "ACH-000579",
+      "name": "UACC-257",
+      "tissue": "Skin"
+    },
+    {
+      "id": 80,
+      "depmap_id": "ACH-000581",
+      "name": "SNU-16",
+      "tissue": "Stomach"
+    },
+    {
+      "id": 81,
+      "depmap_id": "ACH-000582",
+      "name": "COLO 741",
+      "tissue": "Skin"
+    },
+    {
+      "id": 82,
+      "depmap_id": "ACH-000587",
+      "name": "NCI-H1975",
+      "tissue": "Lung"
+    },
+    {
+      "id": 83,
+      "depmap_id": "ACH-000589",
+      "name": "NCI-H1437",
+      "tissue": "Lung"
+    },
+    {
+      "id": 84,
+      "depmap_id": "ACH-000614",
+      "name": "RVH-421",
+      "tissue": "Skin"
+    },
+    {
+      "id": 85,
+      "depmap_id": "ACH-000615",
+      "name": "SK-MEL-28",
+      "tissue": "Skin"
+    },
+    {
+      "id": 86,
+      "depmap_id": "ACH-000617",
+      "name": "OVCAR-4",
+      "tissue": "Ovary"
+    },
+    {
+      "id": 87,
+      "depmap_id": "ACH-000621",
+      "name": "MDA-MB-157",
+      "tissue": "Breast"
+    },
+    {
+      "id": 88,
+      "depmap_id": "ACH-000624",
+      "name": "HCC1806",
+      "tissue": "Breast"
+    },
+    {
+      "id": 89,
+      "depmap_id": "ACH-000644",
+      "name": "COLO 829",
+      "tissue": "Skin"
+    },
+    {
+      "id": 90,
+      "depmap_id": "ACH-000649",
+      "name": "786-0",
+      "tissue": "Kidney"
+    },
+    {
+      "id": 91,
+      "depmap_id": "ACH-000651",
+      "name": "SW-620",
+      "tissue": "Large_Intestine"
+    },
+    {
+      "id": 92,
+      "depmap_id": "ACH-000655",
+      "name": "SF-268",
+      "tissue": "Central_Nervous_System"
+    },
+    {
+      "id": 93,
+      "depmap_id": "ACH-000657",
+      "name": "A2780",
+      "tissue": "Ovary"
+    },
+    {
+      "id": 94,
+      "depmap_id": "ACH-000665",
+      "name": "SKMES1",
+      "tissue": "Lung"
+    },
+    {
+      "id": 95,
+      "depmap_id": "ACH-000668",
+      "name": "HCC70",
+      "tissue": "Breast"
+    },
+    {
+      "id": 96,
+      "depmap_id": "ACH-000669",
+      "name": "SW900",
+      "tissue": "Lung"
+    },
+    {
+      "id": 97,
+      "depmap_id": "ACH-000680",
+      "name": "SW948",
+      "tissue": "Large_Intestine"
+    },
+    {
+      "id": 98,
+      "depmap_id": "ACH-000681",
+      "name": "A549",
+      "tissue": "Lung"
+    },
+    {
+      "id": 99,
+      "depmap_id": "ACH-000696",
+      "name": "OVCAR-8",
+      "tissue": "Ovary"
+    },
+    {
+      "id": 100,
+      "depmap_id": "ACH-000699",
+      "name": "HCC1395",
+      "tissue": "Breast"
+    },
+    {
+      "id": 101,
+      "depmap_id": "ACH-000702",
+      "name": "L-1236",
+      "tissue": "Haematopoietic_And_Lymphoid_Tissue"
+    },
+    {
+      "id": 102,
+      "depmap_id": "ACH-000706",
+      "name": "EKVX",
+      "tissue": "Lung"
+    },
+    {
+      "id": 103,
+      "depmap_id": "ACH-000713",
+      "name": "CAOV3",
+      "tissue": "Ovary"
+    },
+    {
+      "id": 104,
+      "depmap_id": "ACH-000714",
+      "name": "KMS-11",
+      "tissue": "Haematopoietic_And_Lymphoid_Tissue"
+    },
+    {
+      "id": 105,
+      "depmap_id": "ACH-000718",
+      "name": "NCI-H2291",
+      "tissue": "Lung"
+    },
+    {
+      "id": 106,
+      "depmap_id": "ACH-000720",
+      "name": "TCCSUP",
+      "tissue": "Urinary_Tract"
+    },
+    {
+      "id": 107,
+      "depmap_id": "ACH-000724",
+      "name": "HT-1376",
+      "tissue": "Urinary_Tract"
+    },
+    {
+      "id": 108,
+      "depmap_id": "ACH-000730",
+      "name": "SK-MEL-5",
+      "tissue": "Skin"
+    },
+    {
+      "id": 109,
+      "depmap_id": "ACH-000747",
+      "name": "NCI-H1703",
+      "tissue": "Lung"
+    },
+    {
+      "id": 110,
+      "depmap_id": "ACH-000750",
+      "name": "LOX IMVI",
+      "tissue": "Skin"
+    },
+    {
+      "id": 111,
+      "depmap_id": "ACH-000753",
+      "name": "JMSU-1",
+      "tissue": "Urinary_Tract"
+    },
+    {
+      "id": 112,
+      "depmap_id": "ACH-000754",
+      "name": "L-428",
+      "tissue": "Haematopoietic_And_Lymphoid_Tissue"
+    },
+    {
+      "id": 113,
+      "depmap_id": "ACH-000757",
+      "name": "A427",
+      "tissue": "Lung"
+    },
+    {
+      "id": 114,
+      "depmap_id": "ACH-000759",
+      "name": "MDA-MB-175-VII",
+      "tissue": "Breast"
+    },
+    {
+      "id": 115,
+      "depmap_id": "ACH-000768",
+      "name": "MDA-MB-231",
+      "tissue": "Breast"
+    },
+    {
+      "id": 116,
+      "depmap_id": "ACH-000779",
+      "name": "PC-9",
+      "tissue": "Lung"
+    },
+    {
+      "id": 117,
+      "depmap_id": "ACH-000783",
+      "name": "CAMA-1",
+      "tissue": "Breast"
+    },
+    {
+      "id": 118,
+      "depmap_id": "ACH-000785",
+      "name": "NCI-H2126",
+      "tissue": "Lung"
+    },
+    {
+      "id": 119,
+      "depmap_id": "ACH-000788",
+      "name": "A2058",
+      "tissue": "Skin"
+    },
+    {
+      "id": 120,
+      "depmap_id": "ACH-000793",
+      "name": "KATO III",
+      "tissue": "Stomach"
+    },
+    {
+      "id": 121,
+      "depmap_id": "ACH-000802",
+      "name": "BFTC-905",
+      "tissue": "Urinary_Tract"
+    },
+    {
+      "id": 122,
+      "depmap_id": "ACH-000810",
+      "name": "SKMEL30",
+      "tissue": "Skin"
+    },
+    {
+      "id": 123,
+      "depmap_id": "ACH-000811",
+      "name": "SK-OV-3",
+      "tissue": "Ovary"
+    },
+    {
+      "id": 124,
+      "depmap_id": "ACH-000817",
+      "name": "RPMI-8226",
+      "tissue": "Haematopoietic_And_Lymphoid_Tissue"
+    },
+    {
+      "id": 125,
+      "depmap_id": "ACH-000820",
+      "name": "SW403",
+      "tissue": "Large_Intestine"
+    },
+    {
+      "id": 126,
+      "depmap_id": "ACH-000825",
+      "name": "HOP-92",
+      "tissue": "Lung"
+    },
+    {
+      "id": 127,
+      "depmap_id": "ACH-000837",
+      "name": "NCI-H322",
+      "tissue": "Lung"
+    },
+    {
+      "id": 128,
+      "depmap_id": "ACH-000849",
+      "name": "MDA-MB-468",
+      "tissue": "Breast"
+    },
+    {
+      "id": 129,
+      "depmap_id": "ACH-000856",
+      "name": "CAL-51",
+      "tissue": "Breast"
+    },
+    {
+      "id": 130,
+      "depmap_id": "ACH-000859",
+      "name": "HCC1954",
+      "tissue": "Breast"
+    },
+    {
+      "id": 131,
+      "depmap_id": "ACH-000860",
+      "name": "NCI-H358",
+      "tissue": "Lung"
+    },
+    {
+      "id": 132,
+      "depmap_id": "ACH-000861",
+      "name": "HOP-62",
+      "tissue": "Lung"
+    },
+    {
+      "id": 133,
+      "depmap_id": "ACH-000876",
+      "name": "MDA-MB-415",
+      "tissue": "Breast"
+    },
+    {
+      "id": 134,
+      "depmap_id": "ACH-000880",
+      "name": "AGS",
+      "tissue": "Stomach"
+    },
+    {
+      "id": 135,
+      "depmap_id": "ACH-000888",
+      "name": "NCI-H1793",
+      "tissue": "Lung"
+    },
+    {
+      "id": 136,
+      "depmap_id": "ACH-000892",
+      "name": "NCI-H1563",
+      "tissue": "Lung"
+    },
+    {
+      "id": 137,
+      "depmap_id": "ACH-000896",
+      "name": "647V",
+      "tissue": "Urinary_Tract"
+    },
+    {
+      "id": 138,
+      "depmap_id": "ACH-000900",
+      "name": "NCIH23",
+      "tissue": "Lung"
+    },
+    {
+      "id": 139,
+      "depmap_id": "ACH-000902",
+      "name": "CAL-148",
+      "tissue": "Breast"
+    },
+    {
+      "id": 140,
+      "depmap_id": "ACH-000906",
+      "name": "ES2",
+      "tissue": "Ovary"
+    },
+    {
+      "id": 141,
+      "depmap_id": "ACH-000910",
+      "name": "MDA-MB-453",
+      "tissue": "Breast"
+    },
+    {
+      "id": 142,
+      "depmap_id": "ACH-000915",
+      "name": "IPC-298",
+      "tissue": "Skin"
+    },
+    {
+      "id": 143,
+      "depmap_id": "ACH-000927",
+      "name": "BT-474",
+      "tissue": "Breast"
+    },
+    {
+      "id": 144,
+      "depmap_id": "ACH-000930",
+      "name": "HCC1569",
+      "tissue": "Breast"
+    },
+    {
+      "id": 145,
+      "depmap_id": "ACH-000934",
+      "name": "MDA-MB-361",
+      "tissue": "Breast"
+    },
+    {
+      "id": 146,
+      "depmap_id": "ACH-000943",
+      "name": "RKO",
+      "tissue": "Large_Intestine"
+    },
+    {
+      "id": 147,
+      "depmap_id": "ACH-000950",
+      "name": "LOVO",
+      "tissue": "Large_Intestine"
+    },
+    {
+      "id": 148,
+      "depmap_id": "ACH-000956",
+      "name": "22Rv1",
+      "tissue": "Prostate"
+    },
+    {
+      "id": 149,
+      "depmap_id": "ACH-000958",
+      "name": "SW48",
+      "tissue": "Large_Intestine"
+    },
+    {
+      "id": 150,
+      "depmap_id": "ACH-000966",
+      "name": "IGROV1",
+      "tissue": "Ovary"
+    },
+    {
+      "id": 151,
+      "depmap_id": "ACH-000968",
+      "name": "COLO 792",
+      "tissue": "Skin"
+    },
+    {
+      "id": 152,
+      "depmap_id": "ACH-000969",
+      "name": "KM12",
+      "tissue": "Large_Intestine"
+    },
+    {
+      "id": 153,
+      "depmap_id": "ACH-000971",
+      "name": "HCT116",
+      "tissue": "Large_Intestine"
+    },
+    {
+      "id": 154,
+      "depmap_id": "ACH-000987",
+      "name": "MeWo",
+      "tissue": "Skin"
+    },
+    {
+      "id": 155,
+      "depmap_id": "ACH-000997",
+      "name": "HCT-15",
+      "tissue": "Large_Intestine"
+    },
+    {
+      "id": 156,
+      "depmap_id": "ACH-001061",
+      "name": "DLD1",
+      "tissue": "Large_Intestine"
+    },
+    {
+      "id": 157,
+      "depmap_id": "ACH-001151",
+      "name": "OVCAR-5",
+      "tissue": "Ovary"
+    },
+    {
+      "id": 158,
+      "depmap_id": "ACH-001190",
+      "name": "SK-MEL-2",
+      "tissue": "Skin"
+    },
+    {
+      "id": 159,
+      "depmap_id": "ACH-001196",
+      "name": "SMS-CTR",
+      "tissue": "Soft_Tissue"
+    },
+    {
+      "id": 160,
+      "depmap_id": "ACH-001374",
+      "name": "PA1",
+      "tissue": "Ovary"
+    },
+    {
+      "id": 161,
+      "depmap_id": "ACH-001390",
+      "name": "SUM149PT",
+      "tissue": "Breast"
+    },
+    {
+      "id": 162,
+      "depmap_id": "ACH-001396",
+      "name": "SUM52PE",
+      "tissue": "Breast"
+    },
+    {
+      "id": 163,
+      "depmap_id": "ACH-001418",
+      "name": "UWB1289",
+      "tissue": "Ovary"
+    },
+    {
+      "id": 164,
+      "depmap_id": "ACH-001458",
+      "name": "C75",
+      "tissue": "Large_Intestine"
+    },
+    {
+      "id": 165,
+      "depmap_id": "ACH-001685",
+      "name": "U-HO1",
+      "tissue": "Haematopoietic_And_Lymphoid_Tissue"
+    },
+    {
+      "id": 166,
+      "depmap_id": "ACH-001751",
+      "name": "Rh36",
+      "tissue": "Soft_Tissue"
+    },
+    {
+      "id": 167,
+      "depmap_id": "ACH-001819",
+      "name": "MFM-223",
+      "tissue": "Breast"
+    }
+  ]
+}
