@@ -5,4 +5,5 @@ data/raw/
 data/processed/*.pt
 data/processed/*.csv
 !data/processed/metadata.json
+!data/processed/trimodal_store.pt
 .vscode/

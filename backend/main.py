@@ -1,10 +1,15 @@
 import itertools
 import json
+from pathlib import Path
+
 import torch
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse
 from pydantic import BaseModel, Field
+
+BASE_DIR = Path(__file__).resolve().parent.parent
+
 from models.trimodal_net import FastTriModalSynergyNet
 
 app = FastAPI(title="Tri-Modal Cancer Drug Synergy API", version="1.0.0")
@@ -18,13 +23,13 @@ app.add_middleware(
 
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
-with open(r"data\processed\metadata.json", "r") as f:
+with open(BASE_DIR / "data" / "processed" / "metadata.json", "r", encoding="utf-8") as f:
     META = json.load(f)
 
 DRUG_BY_ID = {d["id"]: d for d in META["drugs"]}
 CELL_BY_ID = {c["id"]: c for c in META["cells"]}
 
-store = torch.load(r"data\processed\trimodal_store.pt", weights_only=True)
+store = torch.load(BASE_DIR / "data" / "processed" / "trimodal_store.pt", weights_only=True)
 drug_list = sorted(store["struct_tokens"].keys())
 cell_list = sorted(store["cell"].keys())
 
@@ -39,7 +44,9 @@ tables = {
 }
 
 model = FastTriModalSynergyNet(hidden_dim=128, dropout=0.25, mode="trimodal").to(device)
-model.load_state_dict(torch.load(r"checkpoints\trimodal_production.pt", map_location=device, weights_only=True))
+model.load_state_dict(
+    torch.load(BASE_DIR / "checkpoints" / "trimodal_production.pt", map_location=device, weights_only=True)
+)
 model.eval()
 
 ALL_PAIRS = list(itertools.combinations(range(len(drug_list)), 2))
@@ -61,7 +68,7 @@ class RecommendRequest(BaseModel):
 
 @app.get("/")
 def serve_frontend():
-    return FileResponse(r"frontend\index.html")
+    return FileResponse(BASE_DIR / "frontend" / "index.html")
 
 
 @app.get("/api/health")
