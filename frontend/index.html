@@ -6,11 +6,11 @@
   <title>Tri-Modal Cancer Drug Synergy AI</title>
   <style>
     :root {
-      --bg: #0b1120;
-      --card: #111827;
-      --border: #1f2937;
-      --input: #1e293b;
-      --text: #f1f5f9;
+      --bg: #070b14;
+      --card: rgba(17, 24, 39, 0.88);
+      --border: rgba(148, 163, 184, 0.16);
+      --input: #162033;
+      --text: #f8fafc;
       --muted: #94a3b8;
       --emerald: #10b981;
       --emerald-dark: #064e3b;
@@ -18,13 +18,20 @@
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      background: var(--bg);
+      min-height: 100vh;
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(circle at 12% 8%, rgba(16, 185, 129, 0.15), transparent 42%),
+        radial-gradient(circle at 88% 12%, rgba(79, 70, 229, 0.16), transparent 45%),
+        radial-gradient(circle at 50% 100%, rgba(14, 165, 233, 0.08), transparent 50%);
+      background-attachment: fixed;
       color: var(--text);
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       line-height: 1.5;
     }
     header {
-      background: rgba(17, 24, 39, 0.95);
+      background: rgba(17, 24, 39, 0.92);
+      backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border);
       padding: 16px 24px;
       position: sticky;
@@ -63,10 +70,11 @@
     .stack { display: flex; flex-direction: column; gap: 24px; }
     .card {
       background: var(--card);
+      backdrop-filter: blur(8px);
       border: 1px solid var(--border);
       border-radius: 16px;
       padding: 24px;
-      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
     }
     .card h2 { font-size: 1.05rem; margin-bottom: 16px; color: #fff; }
     .field { margin-bottom: 14px; }
@@ -267,15 +275,17 @@
   </main>
 
   <script>
+    const API_BASE_URL = 'https://synergy-trimodel-1.onrender.com';
+
     async function init() {
       const badge = document.getElementById('statusBadge');
       try {
-        const hRes = await fetch('/api/health');
+        const hRes = await fetch(`${API_BASE_URL}/api/health`);
         if (!hRes.ok) throw new Error('Health HTTP ' + hRes.status);
         const health = await hRes.json();
         badge.textContent = 'Online • ' + health.device.toUpperCase() + ' (' + health.drugs + ' Drugs, ' + health.cells + ' Cells)';
 
-        const mRes = await fetch('/api/options');
+        const mRes = await fetch(`${API_BASE_URL}/api/options`);
         if (!mRes.ok) throw new Error('Options HTTP ' + mRes.status);
         const meta = await mRes.json();
 
@@ -296,80 +306,86 @@
           dBSel.add(optB);
         });
       } catch (err) {
-        badge.textContent = 'Offline — Start Uvicorn in Terminal';
+        badge.textContent = 'Offline — Backend Unreachable';
         badge.style.background = '#450a0a';
         badge.style.color = '#fca5a5';
         badge.style.borderColor = '#dc2626';
         document.getElementById('pairSubtitle').textContent = 'Error: ' + err.message;
       }
     }
-function updateBars(s, ds, drs) {
-document.getElementById('barStruct').style.width = (s * 100).toFixed(1) + '%';
-document.getElementById('valStruct').textContent = (s * 100).toFixed(1) + '%';
-document.getElementById('barDS').style.width = (ds * 100).toFixed(1) + '%';
-document.getElementById('valDS').textContent = (ds * 100).toFixed(1) + '%';
-document.getElementById('barDRS').style.width = (drs * 100).toFixed(1) + '%';
-document.getElementById('valDRS').textContent = (drs * 100).toFixed(1) + '%';
-}
-async function predictPair() {
-try {
-const payload = {
-drug_a_id: parseInt(document.getElementById('drugASelect').value),
-drug_b_id: parseInt(document.getElementById('drugBSelect').value),
-cell_id: parseInt(document.getElementById('cellSelect').value)
-};
-const res = await fetch('/api/predict', {
-method: 'POST',
-headers: { 'Content-Type': 'application/json' },
-body: JSON.stringify(payload)
-});
-const data = await res.json();
-if (!res.ok) { alert(JSON.stringify(data.detail)); return; }
-document.getElementById('scoreDisplay').textContent = data.synergy_score.toFixed(2);
-document.getElementById('pairSubtitle').textContent = data.drug_a.name + ' + ' + data.drug_b.name + ' in ' + data.cell_line.name;
-const badge = document.getElementById('classBadge');
-badge.textContent = data.classification;
-badge.className = data.synergy_score > 10 ? 'pill-ready pill-syn' : 'pill-ready pill-non';
-const g = data.gate_weights;
-updateBars(g.structure, g.drug_signature_ds, g.resistance_signature_drs);
-} catch (err) {
-alert('Prediction failed: ' + err.message);
-}
-}
-async function recommendTop() {
-try {
-const cell_id = parseInt(document.getElementById('cellSelect').value);
-const res = await fetch('/api/recommend', {
-method: 'POST',
-headers: { 'Content-Type': 'application/json' },
-body: JSON.stringify({ cell_id, top_k: 10 })
-});
-const data = await res.json();
-if (!res.ok) { alert(JSON.stringify(data.detail)); return; }
-document.getElementById('recCellLabel').textContent = data.cell_line.name + ' (' + data.cell_line.tissue + ')';
-const tbody = document.getElementById('recTableBody');
-tbody.innerHTML = '';
-data.recommendations.forEach(r => {
-const tr = tbody.insertRow();
-const cRank = tr.insertCell();
-cRank.className = 'rank-cell';
-cRank.textContent = '#' + r.rank;
-const cDrugA = tr.insertCell();
-cDrugA.textContent = r.drug_a;
-const cDrugB = tr.insertCell();
-cDrugB.textContent = r.drug_b;
-const cScore = tr.insertCell();
-cScore.className = 'score-cell';
-cScore.textContent = r.synergy_score.toFixed(2);
-const cGate = tr.insertCell();
-cGate.className = 'subtitle';
-cGate.textContent = '[' + r.gate_weights.structure.toFixed(2) + ' / ' +
-r.gate_weights.ds.toFixed(2) + ' / ' +
-r.gate_weights.drs.toFixed(2) + ']';
-});
-} catch (err) {
-alert('Screening failed: ' + err.message);
-}
-}
-init();
-    </script>
+
+    function updateBars(s, ds, drs) {
+      document.getElementById('barStruct').style.width = (s * 100).toFixed(1) + '%';
+      document.getElementById('valStruct').textContent = (s * 100).toFixed(1) + '%';
+      document.getElementById('barDS').style.width = (ds * 100).toFixed(1) + '%';
+      document.getElementById('valDS').textContent = (ds * 100).toFixed(1) + '%';
+      document.getElementById('barDRS').style.width = (drs * 100).toFixed(1) + '%';
+      document.getElementById('valDRS').textContent = (drs * 100).toFixed(1) + '%';
+    }
+
+    async function predictPair() {
+      try {
+        const payload = {
+          drug_a_id: parseInt(document.getElementById('drugASelect').value),
+          drug_b_id: parseInt(document.getElementById('drugBSelect').value),
+          cell_id: parseInt(document.getElementById('cellSelect').value)
+        };
+        const res = await fetch(`${API_BASE_URL}/api/predict`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+        const data = await res.json();
+        if (!res.ok) { alert(JSON.stringify(data.detail)); return; }
+        document.getElementById('scoreDisplay').textContent = data.synergy_score.toFixed(2);
+        document.getElementById('pairSubtitle').textContent = data.drug_a.name + ' + ' + data.drug_b.name + ' in ' + data.cell_line.name;
+        const badge = document.getElementById('classBadge');
+        badge.textContent = data.classification;
+        badge.className = data.synergy_score > 10 ? 'pill-ready pill-syn' : 'pill-ready pill-non';
+        const g = data.gate_weights;
+        updateBars(g.structure, g.drug_signature_ds, g.resistance_signature_drs);
+      } catch (err) {
+        alert('Prediction failed: ' + err.message);
+      }
+    }
+
+    async function recommendTop() {
+      try {
+        const cell_id = parseInt(document.getElementById('cellSelect').value);
+        const res = await fetch(`${API_BASE_URL}/api/recommend`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ cell_id, top_k: 10 })
+        });
+        const data = await res.json();
+        if (!res.ok) { alert(JSON.stringify(data.detail)); return; }
+        document.getElementById('recCellLabel').textContent = data.cell_line.name + ' (' + data.cell_line.tissue + ')';
+        const tbody = document.getElementById('recTableBody');
+        tbody.innerHTML = '';
+        data.recommendations.forEach(r => {
+          const tr = tbody.insertRow();
+          const cRank = tr.insertCell();
+          cRank.className = 'rank-cell';
+          cRank.textContent = '#' + r.rank;
+          const cDrugA = tr.insertCell();
+          cDrugA.textContent = r.drug_a;
+          const cDrugB = tr.insertCell();
+          cDrugB.textContent = r.drug_b;
+          const cScore = tr.insertCell();
+          cScore.className = 'score-cell';
+          cScore.textContent = r.synergy_score.toFixed(2);
+          const cGate = tr.insertCell();
+          cGate.className = 'subtitle';
+          cGate.textContent = '[' + r.gate_weights.structure.toFixed(2) + ' / ' +
+            r.gate_weights.ds.toFixed(2) + ' / ' +
+            r.gate_weights.drs.toFixed(2) + ']';
+        });
+      } catch (err) {
+        alert('Screening failed: ' + err.message);
+      }
+    }
+
+    init();
+  </script>
+</body>
+</html>
