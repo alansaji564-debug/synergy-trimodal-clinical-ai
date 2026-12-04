@@ -1,0 +1,505 @@
+cell_line,tissue,rank,drug_a,drug_b,synergy_score,risk_percent
+OVCAR3,Ovary,1,Compound-09 (CC(C)C1=CC(=C2NNC(...),Compound-68 (NC(=O)c1ccc(N(C(N)...),47.332,28.3
+OVCAR3,Ovary,2,Compound-61 (Cn1cnc2c(F)c(Nc3cc...),Compound-68 (NC(=O)c1ccc(N(C(N)...),46.152,28.3
+OVCAR3,Ovary,3,Elesclomol,Compound-68 (NC(=O)c1ccc(N(C(N)...),45.327,28.3
+LS513,Large_Intestine,1,Compound-18 (CCC(CC#N)OC(=O)NC(...),Compound-48 (CS(=O)(=O)c1ccc(C(...),76.929,28.3
+LS513,Large_Intestine,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Tipifarnib,74.47,28.3
+LS513,Large_Intestine,3,Compound-18 (CCC(CC#N)OC(=O)NC(...),Tipifarnib,68.444,28.3
+A101D,Skin,1,Compound-23 (CCC1(O)CC2CN(CCc3c...),Compound-49 (C[C@H]1C[C@H](C)C(...),78.695,28.3
+A101D,Skin,2,Compound-28 (CCN(CC)C(=S)SSC(=S...),Compound-41 (COc1cc2nccc(Oc3ccc...),77.456,28.3
+A101D,Skin,3,Compound-16 (CC1(COc2ccc3c(c2)n...),Compound-23 (CCC1(O)CC2CN(CCc3c...),77.397,28.3
+SK-BR-3,Breast,1,Compound-63 (Cn1nnc2c(C(N)=O)nc...),Compound-75 (Nc1ncn(C2CC(O)C(CO...),57.293,28.3
+SK-BR-3,Breast,2,Compound-28 (CCN(CC)C(=S)SSC(=S...),Compound-51 (Cc1cc(Nc2cc(N3CCN(...),56.845,28.3
+SK-BR-3,Breast,3,Compound-51 (Cc1cc(Nc2cc(N3CCN(...),Compound-75 (Nc1ncn(C2CC(O)C(CO...),54.843,28.3
+T24,Urinary_Tract,1,Tipifarnib,Compound-77 (O=C(Nc1cccc(Cl)c1)...),64.296,28.3
+T24,Urinary_Tract,2,Tipifarnib,MK-2206,63.074,28.3
+T24,Urinary_Tract,3,Compound-23 (CCC1(O)CC2CN(CCc3c...),Tipifarnib,57.834,28.3
+MCF7,Breast,1,Compound-27 (CCCS(=O)(=O)Nc1ccc...),AZD8055,36.352,28.3
+MCF7,Breast,2,Compound-09 (CC(C)C1=CC(=C2NNC(...),AZD8055,34.558,28.3
+MCF7,Breast,3,Compound-09 (CC(C)C1=CC(=C2NNC(...),Miransertib,33.717,28.3
+KPL1,Breast,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-51 (Cc1cc(Nc2cc(N3CCN(...),72.439,28.3
+KPL1,Breast,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Tipifarnib,70.34,28.3
+KPL1,Breast,3,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-27 (CCCS(=O)(=O)Nc1ccc...),69.258,28.3
+NCIH1650,Lung,1,Palbociclib,MK-2206,40.143,28.3
+NCIH1650,Lung,2,Palbociclib,Tipifarnib,37.418,28.3
+NCIH1650,Lung,3,Tipifarnib,Compound-68 (NC(=O)c1ccc(N(C(N)...),37.052,28.3
+ACHN,Kidney,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Tipifarnib,56.252,28.3
+ACHN,Kidney,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Miransertib,53.815,28.3
+ACHN,Kidney,3,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-28 (CCN(CC)C(=S)SSC(=S...),53.8,28.3
+PC-3,Prostate,1,Compound-61 (Cn1cnc2c(F)c(Nc3cc...),Compound-68 (NC(=O)c1ccc(N(C(N)...),72.354,28.3
+PC-3,Prostate,2,Compound-33 (CN1CCN(c2ccc3c(c2)...),Compound-61 (Cn1cnc2c(F)c(Nc3cc...),67.314,28.3
+PC-3,Prostate,3,Palbociclib,Compound-61 (Cn1cnc2c(F)c(Nc3cc...),65.499,28.3
+ZR751,Breast,1,Compound-61 (Cn1cnc2c(F)c(Nc3cc...),Compound-68 (NC(=O)c1ccc(N(C(N)...),35.175,28.3
+ZR751,Breast,2,Elesclomol,Compound-68 (NC(=O)c1ccc(N(C(N)...),30.201,28.3
+ZR751,Breast,3,Compound-21 (CCC1(O)C(=O)OCc2c1...),Compound-68 (NC(=O)c1ccc(N(C(N)...),25.041,28.3
+HCC1187,Breast,1,Erlotinib,Compound-23 (CCC1(O)CC2CN(CCc3c...),46.229,28.3
+HCC1187,Breast,2,Erlotinib,Compound-04 (CC(=Cc1csc(C)n1)C1...),42.8,28.3
+HCC1187,Breast,3,AZD8055,MK-2206,41.753,28.3
+VCAP,Prostate,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Tipifarnib,78.144,28.3
+VCAP,Prostate,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-51 (Cc1cc(Nc2cc(N3CCN(...),77.935,28.3
+VCAP,Prostate,3,Compound-18 (CCC(CC#N)OC(=O)NC(...),Compound-48 (CS(=O)(=O)c1ccc(C(...),73.806,28.3
+T-47D,Breast,1,Miransertib,Tipifarnib,33.244,28.3
+T-47D,Breast,2,AZD8055,Tipifarnib,31.346,28.3
+T-47D,Breast,3,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Tipifarnib,31.253,28.3
+HS 578T,Breast,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Tipifarnib,45.203,28.3
+HS 578T,Breast,2,Palbociclib,Compound-15 (CC1(C)CCC(c2ccc(Cl...),44.373,28.3
+HS 578T,Breast,3,Tipifarnib,Compound-68 (NC(=O)c1ccc(N(C(N)...),43.233,28.3
+PANC-1,Pancreas,1,Elesclomol,Tipifarnib,39.77,28.3
+PANC-1,Pancreas,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Tipifarnib,38.601,28.3
+PANC-1,Pancreas,3,Erlotinib,Compound-04 (CC(=Cc1csc(C)n1)C1...),35.206,28.3
+RD,Soft_Tissue,1,Miransertib,Tipifarnib,68.691,28.3
+RD,Soft_Tissue,2,Palbociclib,MK-2206,66.121,28.3
+RD,Soft_Tissue,3,Palbociclib,Compound-74 (Nc1nc(F)nc2c1ncn2C...),65.136,28.3
+CAL-120,Breast,1,Elesclomol,AZD8055,77.187,28.3
+CAL-120,Breast,2,Elesclomol,Compound-86 (Oc1cccc(-c2nc(N3CC...),67.535,28.3
+CAL-120,Breast,3,Compound-15 (CC1(C)CCC(c2ccc(Cl...),AZD8055,66.426,28.3
+A375,Skin,1,Miransertib,Tipifarnib,87.869,28.3
+A375,Skin,2,Palbociclib,Miransertib,86.448,28.3
+A375,Skin,3,Miransertib,Compound-61 (Cn1cnc2c(F)c(Nc3cc...),86.227,28.3
+HCC1937,Breast,1,Erlotinib,Compound-23 (CCC1(O)CC2CN(CCc3c...),38.527,28.3
+HCC1937,Breast,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Tipifarnib,35.572,28.3
+HCC1937,Breast,3,Tipifarnib,SB-590885,35.171,28.3
+U251,Central_Nervous_System,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Tipifarnib,59.417,28.3
+U251,Central_Nervous_System,2,Compound-18 (CCC(CC#N)OC(=O)NC(...),Tipifarnib,51.795,28.3
+U251,Central_Nervous_System,3,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-16 (CC1(COc2ccc3c(c2)n...),45.609,28.3
+RT-4,Urinary_Tract,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-51 (Cc1cc(Nc2cc(N3CCN(...),92.456,28.3
+RT-4,Urinary_Tract,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-33 (CN1CCN(c2ccc3c(c2)...),83.516,28.3
+RT-4,Urinary_Tract,3,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-77 (O=C(Nc1cccc(Cl)c1)...),82.912,28.3
+DU4475,Breast,1,Elesclomol,Compound-77 (O=C(Nc1cccc(Cl)c1)...),77.237,28.3
+DU4475,Breast,2,Elesclomol,MK-2206,76.664,28.3
+DU4475,Breast,3,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-77 (O=C(Nc1cccc(Cl)c1)...),71.951,28.3
+Calu-6,Lung,1,Compound-09 (CC(C)C1=CC(=C2NNC(...),Idelalisib,44.086,27.7
+Calu-6,Lung,2,Elesclomol,Tipifarnib,43.935,28.3
+Calu-6,Lung,3,Compound-09 (CC(C)C1=CC(=C2NNC(...),Compound-35 (COC(=O)c1ccc2c(c1)...),40.727,28.3
+HDLM-2,Haematopoietic_And_Lymphoid_Tissue,1,Compound-61 (Cn1cnc2c(F)c(Nc3cc...),Compound-68 (NC(=O)c1ccc(N(C(N)...),45.166,28.3
+HDLM-2,Haematopoietic_And_Lymphoid_Tissue,2,Elesclomol,Compound-68 (NC(=O)c1ccc(N(C(N)...),44.068,28.3
+HDLM-2,Haematopoietic_And_Lymphoid_Tissue,3,Compound-22 (CCC1(O)CC2CN(CCc3c...),Compound-28 (CCN(CC)C(=S)SSC(=S...),40.163,28.3
+SF-539,Central_Nervous_System,1,Compound-61 (Cn1cnc2c(F)c(Nc3cc...),Compound-68 (NC(=O)c1ccc(N(C(N)...),49.763,28.3
+SF-539,Central_Nervous_System,2,Palbociclib,Compound-09 (CC(C)C1=CC(=C2NNC(...),49.428,28.3
+SF-539,Central_Nervous_System,3,Tipifarnib,Compound-68 (NC(=O)c1ccc(N(C(N)...),47.679,28.3
+HCC38,Breast,1,Tipifarnib,MK-2206,56.693,28.3
+HCC38,Breast,2,Compound-21 (CCC1(O)C(=O)OCc2c1...),MK-2206,56.462,28.3
+HCC38,Breast,3,MK-2206,Compound-77 (O=C(Nc1cccc(Cl)c1)...),55.54,28.3
+HCC1419,Breast,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),AZD8055,42.073,28.3
+HCC1419,Breast,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-77 (O=C(Nc1cccc(Cl)c1)...),41.954,28.3
+HCC1419,Breast,3,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Tipifarnib,41.246,28.3
+BT-549,Breast,1,Compound-22 (CCC1(O)CC2CN(CCc3c...),Compound-58 (Cc1cnc(-c2cnc(NCCN...),32.11,28.3
+BT-549,Breast,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),AZD8055,31.676,28.3
+BT-549,Breast,3,Elesclomol,Compound-66 (NC(=O)N1CCC(CC(=O)...),31.194,28.3
+OV90,Ovary,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-51 (Cc1cc(Nc2cc(N3CCN(...),65.94,28.3
+OV90,Ovary,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Tipifarnib,58.991,28.3
+OV90,Ovary,3,Compound-18 (CCC(CC#N)OC(=O)NC(...),Compound-48 (CS(=O)(=O)c1ccc(C(...),58.432,28.3
+WM115,Skin,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-51 (Cc1cc(Nc2cc(N3CCN(...),107.229,28.3
+WM115,Skin,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-77 (O=C(Nc1cccc(Cl)c1)...),105.527,28.3
+WM115,Skin,3,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-49 (C[C@H]1C[C@H](C)C(...),101.269,28.3
+NCIH2122,Lung,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-77 (O=C(Nc1cccc(Cl)c1)...),77.661,28.3
+NCIH2122,Lung,2,Elesclomol,Compound-77 (O=C(Nc1cccc(Cl)c1)...),71.963,28.3
+NCIH2122,Lung,3,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-16 (CC1(COc2ccc3c(c2)n...),69.612,28.3
+HT144,Skin,1,Compound-48 (CS(=O)(=O)c1ccc(C(...),Tipifarnib,75.229,28.3
+HT144,Skin,2,Palbociclib,Tipifarnib,74.235,28.3
+HT144,Skin,3,Compound-33 (CN1CCN(c2ccc3c(c2)...),Tipifarnib,69.78,28.3
+MSTO,Pleura,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-51 (Cc1cc(Nc2cc(N3CCN(...),75.743,28.3
+MSTO,Pleura,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-77 (O=C(Nc1cccc(Cl)c1)...),73.163,28.3
+MSTO,Pleura,3,Compound-15 (CC1(C)CCC(c2ccc(Cl...),MK-2206,72.678,28.3
+NCI-H3122,Lung,1,Erlotinib,Compound-04 (CC(=Cc1csc(C)n1)C1...),43.978,28.3
+NCI-H3122,Lung,2,Compound-09 (CC(C)C1=CC(=C2NNC(...),MK-2206,42.701,28.3
+NCI-H3122,Lung,3,Compound-05 (CC(=O)Nc1cccc(-n2c...),Compound-35 (COC(=O)c1ccc2c(c1)...),40.912,28.3
+SR,Haematopoietic_And_Lymphoid_Tissue,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-16 (CC1(COc2ccc3c(c2)n...),58.348,28.3
+SR,Haematopoietic_And_Lymphoid_Tissue,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-48 (CS(=O)(=O)c1ccc(C(...),54.743,28.3
+SR,Haematopoietic_And_Lymphoid_Tissue,3,Compound-15 (CC1(C)CCC(c2ccc(Cl...),AZD8055,54.52,28.3
+NCI-H522,Lung,1,Compound-61 (Cn1cnc2c(F)c(Nc3cc...),Compound-68 (NC(=O)c1ccc(N(C(N)...),76.594,28.3
+NCI-H522,Lung,2,Palbociclib,Compound-61 (Cn1cnc2c(F)c(Nc3cc...),67.206,28.3
+NCI-H522,Lung,3,Tipifarnib,Compound-68 (NC(=O)c1ccc(N(C(N)...),66.41,28.3
+RPMI7951,Skin,1,Compound-51 (Cc1cc(Nc2cc(N3CCN(...),Compound-71 (Nc1cccc2c1CN(C1CCC...),104.616,28.3
+RPMI7951,Skin,2,Compound-49 (C[C@H]1C[C@H](C)C(...),Compound-71 (Nc1cccc2c1CN(C1CCC...),89.962,28.3
+RPMI7951,Skin,3,Tipifarnib,Compound-71 (Nc1cccc2c1CN(C1CCC...),86.89,28.3
+HCC1500,Breast,1,Palbociclib,Tipifarnib,53.467,28.3
+HCC1500,Breast,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Tipifarnib,50.346,28.3
+HCC1500,Breast,3,Compound-33 (CN1CCN(c2ccc3c(c2)...),Tipifarnib,49.41,28.3
+HCC1428,Breast,1,Compound-22 (CCC1(O)CC2CN(CCc3c...),Compound-58 (Cc1cnc(-c2cnc(NCCN...),49.52,28.3
+HCC1428,Breast,2,Compound-22 (CCC1(O)CC2CN(CCc3c...),Compound-86 (Oc1cccc(-c2nc(N3CC...),47.56,28.3
+HCC1428,Breast,3,Compound-28 (CCN(CC)C(=S)SSC(=S...),MK-2206,46.271,28.3
+NCI-H226,Lung,1,Palbociclib,Compound-15 (CC1(C)CCC(c2ccc(Cl...),58.993,28.3
+NCI-H226,Lung,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Tipifarnib,52.173,28.3
+NCI-H226,Lung,3,Compound-61 (Cn1cnc2c(F)c(Nc3cc...),Tipifarnib,50.068,28.3
+HCC1143,Breast,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Elesclomol,52.401,28.3
+HCC1143,Breast,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-25 (CCCCCCCCCCCC1=C(O)...),48.634,28.3
+HCC1143,Breast,3,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-51 (Cc1cc(Nc2cc(N3CCN(...),47.166,28.3
+SF-295,Central_Nervous_System,1,Compound-21 (CCC1(O)C(=O)OCc2c1...),Compound-61 (Cn1cnc2c(F)c(Nc3cc...),56.283,28.3
+SF-295,Central_Nervous_System,2,Compound-61 (Cn1cnc2c(F)c(Nc3cc...),Tipifarnib,55.269,28.3
+SF-295,Central_Nervous_System,3,Palbociclib,Compound-61 (Cn1cnc2c(F)c(Nc3cc...),52.067,28.3
+SW780,Urinary_Tract,1,Compound-51 (Cc1cc(Nc2cc(N3CCN(...),Compound-61 (Cn1cnc2c(F)c(Nc3cc...),66.799,28.3
+SW780,Urinary_Tract,2,Compound-61 (Cn1cnc2c(F)c(Nc3cc...),Tipifarnib,66.427,28.3
+SW780,Urinary_Tract,3,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-49 (C[C@H]1C[C@H](C)C(...),65.91,28.3
+Calu-3,Lung,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Tipifarnib,41.09,28.3
+Calu-3,Lung,2,Palbociclib,Compound-15 (CC1(C)CCC(c2ccc(Cl...),41.021,28.3
+Calu-3,Lung,3,Elesclomol,Tipifarnib,40.672,28.3
+NCIH520,Lung,1,Compound-27 (CCCS(=O)(=O)Nc1ccc...),Tipifarnib,52.11,28.3
+NCIH520,Lung,2,Compound-48 (CS(=O)(=O)c1ccc(C(...),Tipifarnib,51.667,28.3
+NCIH520,Lung,3,Compound-57 (Cc1cn(-c2cc(NC(=O)...),Tipifarnib,50.617,28.3
+J82,Urinary_Tract,1,Tipifarnib,MK-2206,49.628,28.3
+J82,Urinary_Tract,2,Tipifarnib,Compound-77 (O=C(Nc1cccc(Cl)c1)...),45.948,28.3
+J82,Urinary_Tract,3,MK-2206,Compound-77 (O=C(Nc1cccc(Cl)c1)...),45.124,28.3
+COLO 800,Skin,1,Compound-03 (C=C(c1ccc(C(=O)O)c...),Compound-75 (Nc1ncn(C2CC(O)C(CO...),81.052,28.3
+COLO 800,Skin,2,Compound-03 (C=C(c1ccc(C(=O)O)c...),Compound-48 (CS(=O)(=O)c1ccc(C(...),78.649,28.3
+COLO 800,Skin,3,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-48 (CS(=O)(=O)c1ccc(C(...),78.421,28.3
+NCI-H747,Large_Intestine,1,Erlotinib,Compound-04 (CC(=Cc1csc(C)n1)C1...),37.834,28.3
+NCI-H747,Large_Intestine,2,Compound-09 (CC(C)C1=CC(=C2NNC(...),Idelalisib,27.258,27.7
+NCI-H747,Large_Intestine,3,Compound-22 (CCC1(O)CC2CN(CCc3c...),Compound-58 (Cc1cnc(-c2cnc(NCCN...),25.766,28.3
+NCI-H838,Lung,1,Miransertib,Compound-41 (COc1cc2nccc(Oc3ccc...),62.015,28.3
+NCI-H838,Lung,2,Elesclomol,Compound-86 (Oc1cccc(-c2nc(N3CC...),61.548,28.3
+NCI-H838,Lung,3,Elesclomol,Compound-58 (Cc1cnc(-c2cnc(NCCN...),59.886,28.3
+SW837,Large_Intestine,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-51 (Cc1cc(Nc2cc(N3CCN(...),62.699,28.3
+SW837,Large_Intestine,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-49 (C[C@H]1C[C@H](C)C(...),49.88,28.3
+SW837,Large_Intestine,3,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Tipifarnib,45.169,28.3
+TC-71,Bone,1,Compound-28 (CCN(CC)C(=S)SSC(=S...),Elesclomol,29.928,28.3
+TC-71,Bone,2,Elesclomol,Compound-68 (NC(=O)c1ccc(N(C(N)...),28.133,28.3
+TC-71,Bone,3,Elesclomol,Compound-61 (Cn1cnc2c(F)c(Nc3cc...),27.932,28.3
+UACC62,Skin,1,Compound-27 (CCCS(=O)(=O)Nc1ccc...),Tipifarnib,90.846,28.3
+UACC62,Skin,2,Palbociclib,Tipifarnib,83.416,28.3
+UACC62,Skin,3,Compound-55 (Cc1ccc(Nc2nccc(N(C...),Tipifarnib,83.153,28.3
+UO-31,Kidney,1,Compound-61 (Cn1cnc2c(F)c(Nc3cc...),Compound-68 (NC(=O)c1ccc(N(C(N)...),66.595,28.3
+UO-31,Kidney,2,Compound-61 (Cn1cnc2c(F)c(Nc3cc...),Tipifarnib,61.104,28.3
+UO-31,Kidney,3,Tipifarnib,Compound-68 (NC(=O)c1ccc(N(C(N)...),60.28,28.3
+CAKI-1,Kidney,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Tipifarnib,65.369,28.3
+CAKI-1,Kidney,2,Palbociclib,Tipifarnib,58.771,28.3
+CAKI-1,Kidney,3,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-48 (CS(=O)(=O)c1ccc(C(...),57.674,28.3
+NCI-H2228,Lung,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-51 (Cc1cc(Nc2cc(N3CCN(...),85.555,28.3
+NCI-H2228,Lung,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-16 (CC1(COc2ccc3c(c2)n...),84.441,28.3
+NCI-H2228,Lung,3,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-49 (C[C@H]1C[C@H](C)C(...),79.88,28.3
+Mel Ho,Skin,1,Compound-28 (CCN(CC)C(=S)SSC(=S...),Compound-68 (NC(=O)c1ccc(N(C(N)...),95.319,28.3
+Mel Ho,Skin,2,Compound-68 (NC(=O)c1ccc(N(C(N)...),Compound-86 (Oc1cccc(-c2nc(N3CC...),95.049,28.3
+Mel Ho,Skin,3,Compound-58 (Cc1cnc(-c2cnc(NCCN...),Compound-68 (NC(=O)c1ccc(N(C(N)...),91.691,28.3
+NCI-H2085,Lung,1,Palbociclib,Compound-09 (CC(C)C1=CC(=C2NNC(...),47.567,28.3
+NCI-H2085,Lung,2,Elesclomol,Tipifarnib,46.445,28.3
+NCI-H2085,Lung,3,Compound-09 (CC(C)C1=CC(=C2NNC(...),Compound-35 (COC(=O)c1ccc2c(c1)...),45.277,28.3
+NCI-H460,Lung,1,Elesclomol,Compound-68 (NC(=O)c1ccc(N(C(N)...),64.43,28.3
+NCI-H460,Lung,2,Elesclomol,Compound-61 (Cn1cnc2c(F)c(Nc3cc...),59.607,28.3
+NCI-H460,Lung,3,Compound-61 (Cn1cnc2c(F)c(Nc3cc...),Compound-68 (NC(=O)c1ccc(N(C(N)...),57.689,28.3
+RT-112,Urinary_Tract,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Tipifarnib,68.479,28.3
+RT-112,Urinary_Tract,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-77 (O=C(Nc1cccc(Cl)c1)...),67.122,28.3
+RT-112,Urinary_Tract,3,Tipifarnib,Compound-77 (O=C(Nc1cccc(Cl)c1)...),65.648,28.3
+MALME-3M,Skin,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-16 (CC1(COc2ccc3c(c2)n...),65.512,28.3
+MALME-3M,Skin,2,Elesclomol,Compound-68 (NC(=O)c1ccc(N(C(N)...),63.68,28.3
+MALME-3M,Skin,3,Elesclomol,Compound-58 (Cc1cnc(-c2cnc(NCCN...),60.21,28.3
+Huh-7,Liver,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),AZD8055,39.246,28.3
+Huh-7,Liver,2,Elesclomol,AZD8055,36.794,28.3
+Huh-7,Liver,3,Elesclomol,Compound-48 (CS(=O)(=O)c1ccc(C(...),33.514,28.3
+NCI-H2170,Lung,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-51 (Cc1cc(Nc2cc(N3CCN(...),107.216,28.3
+NCI-H2170,Lung,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-71 (Nc1cccc2c1CN(C1CCC...),94.655,28.3
+NCI-H2170,Lung,3,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-49 (C[C@H]1C[C@H](C)C(...),94.1,28.3
+KU-19-19,Urinary_Tract,1,Miransertib,Compound-41 (COc1cc2nccc(Oc3ccc...),79.654,28.3
+KU-19-19,Urinary_Tract,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Miransertib,72.784,28.3
+KU-19-19,Urinary_Tract,3,Compound-18 (CCC(CC#N)OC(=O)NC(...),Compound-35 (COC(=O)c1ccc2c(c1)...),72.751,28.3
+EW-8,Bone,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Tipifarnib,63.796,28.3
+EW-8,Bone,2,Compound-25 (CCCCCCCCCCCC1=C(O)...),Tipifarnib,50.562,28.3
+EW-8,Bone,3,Palbociclib,Compound-15 (CC1(C)CCC(c2ccc(Cl...),50.029,28.3
+SNB-75,Central_Nervous_System,1,Tipifarnib,MK-2206,45.414,28.3
+SNB-75,Central_Nervous_System,2,Tipifarnib,Compound-77 (O=C(Nc1cccc(Cl)c1)...),41.796,28.3
+SNB-75,Central_Nervous_System,3,Compound-21 (CCC1(O)C(=O)OCc2c1...),Tipifarnib,41.271,28.3
+NCI-H1299,Lung,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Tipifarnib,70.024,28.3
+NCI-H1299,Lung,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-49 (C[C@H]1C[C@H](C)C(...),66.0,28.3
+NCI-H1299,Lung,3,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-16 (CC1(COc2ccc3c(c2)n...),64.766,28.3
+Calu-1,Lung,1,Compound-22 (CCC1(O)CC2CN(CCc3c...),Compound-58 (Cc1cnc(-c2cnc(NCCN...),28.515,28.3
+Calu-1,Lung,2,Compound-21 (CCC1(O)C(=O)OCc2c1...),Tipifarnib,27.563,28.3
+Calu-1,Lung,3,Erlotinib,Compound-22 (CCC1(O)CC2CN(CCc3c...),25.437,28.3
+UM-UC-3,Urinary_Tract,1,AZD8055,Tipifarnib,53.23,28.3
+UM-UC-3,Urinary_Tract,2,Lapatinib,Tipifarnib,52.865,25.3
+UM-UC-3,Urinary_Tract,3,Tipifarnib,Compound-77 (O=C(Nc1cccc(Cl)c1)...),49.418,28.3
+DMS 114,Lung,1,Compound-24 (CCC1=CC2CN(C1)Cc1c...),Compound-35 (COC(=O)c1ccc2c(c1)...),71.554,28.3
+DMS 114,Lung,2,Elesclomol,MK-2206,70.284,28.3
+DMS 114,Lung,3,Compound-58 (Cc1cnc(-c2cnc(NCCN...),MK-2206,67.77,28.3
+BT-20,Breast,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),AZD8055,65.742,28.3
+BT-20,Breast,2,Elesclomol,AZD8055,62.116,28.3
+BT-20,Breast,3,Elesclomol,Compound-58 (Cc1cnc(-c2cnc(NCCN...),57.532,28.3
+VM-CUB-1,Urinary_Tract,1,Compound-24 (CCC1=CC2CN(C1)Cc1c...),Elesclomol,49.049,28.3
+VM-CUB-1,Urinary_Tract,2,Elesclomol,Compound-58 (Cc1cnc(-c2cnc(NCCN...),48.203,28.3
+VM-CUB-1,Urinary_Tract,3,Elesclomol,Compound-86 (Oc1cccc(-c2nc(N3CC...),47.711,28.3
+HT-1197,Urinary_Tract,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-77 (O=C(Nc1cccc(Cl)c1)...),73.344,28.3
+HT-1197,Urinary_Tract,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-16 (CC1(COc2ccc3c(c2)n...),65.572,28.3
+HT-1197,Urinary_Tract,3,Compound-18 (CCC(CC#N)OC(=O)NC(...),Compound-77 (O=C(Nc1cccc(Cl)c1)...),64.477,28.3
+K-562,Haematopoietic_And_Lymphoid_Tissue,1,Tipifarnib,Compound-77 (O=C(Nc1cccc(Cl)c1)...),57.955,28.3
+K-562,Haematopoietic_And_Lymphoid_Tissue,2,Miransertib,Tipifarnib,56.535,28.3
+K-562,Haematopoietic_And_Lymphoid_Tissue,3,Compound-41 (COc1cc2nccc(Oc3ccc...),Tipifarnib,51.048,28.3
+HT29,Large_Intestine,1,AZD8055,Tipifarnib,49.037,28.3
+HT29,Large_Intestine,2,Elesclomol,AZD8055,43.281,28.3
+HT29,Large_Intestine,3,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-16 (CC1(COc2ccc3c(c2)n...),43.037,28.3
+A498,Kidney,1,Compound-22 (CCC1(O)CC2CN(CCc3c...),Compound-58 (Cc1cnc(-c2cnc(NCCN...),38.754,28.3
+A498,Kidney,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Tipifarnib,38.046,28.3
+A498,Kidney,3,Compound-22 (CCC1(O)CC2CN(CCc3c...),Compound-86 (Oc1cccc(-c2nc(N3CC...),31.958,28.3
+UACC-812,Breast,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-51 (Cc1cc(Nc2cc(N3CCN(...),52.907,28.3
+UACC-812,Breast,2,Compound-51 (Cc1cc(Nc2cc(N3CCN(...),Compound-77 (O=C(Nc1cccc(Cl)c1)...),51.618,28.3
+UACC-812,Breast,3,Compound-51 (Cc1cc(Nc2cc(N3CCN(...),Tipifarnib,45.733,28.3
+G-361,Skin,1,Compound-27 (CCCS(=O)(=O)Nc1ccc...),Compound-41 (COc1cc2nccc(Oc3ccc...),91.202,28.3
+G-361,Skin,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-27 (CCCS(=O)(=O)Nc1ccc...),84.481,28.3
+G-361,Skin,3,Compound-27 (CCCS(=O)(=O)Nc1ccc...),Compound-35 (COC(=O)c1ccc2c(c1)...),83.936,28.3
+MDAMB436,Breast,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-77 (O=C(Nc1cccc(Cl)c1)...),60.679,28.3
+MDAMB436,Breast,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-51 (Cc1cc(Nc2cc(N3CCN(...),59.668,28.3
+MDAMB436,Breast,3,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-16 (CC1(COc2ccc3c(c2)n...),53.169,28.3
+UACC-257,Skin,1,Compound-61 (Cn1cnc2c(F)c(Nc3cc...),Compound-68 (NC(=O)c1ccc(N(C(N)...),104.405,28.3
+UACC-257,Skin,2,Compound-33 (CN1CCN(c2ccc3c(c2)...),Compound-61 (Cn1cnc2c(F)c(Nc3cc...),98.227,28.3
+UACC-257,Skin,3,Palbociclib,Compound-61 (Cn1cnc2c(F)c(Nc3cc...),95.565,28.3
+SNU-16,Stomach,1,Elesclomol,Compound-68 (NC(=O)c1ccc(N(C(N)...),63.139,28.3
+SNU-16,Stomach,2,Elesclomol,Compound-61 (Cn1cnc2c(F)c(Nc3cc...),61.306,28.3
+SNU-16,Stomach,3,Palbociclib,Elesclomol,58.169,28.3
+COLO 741,Skin,1,Compound-27 (CCCS(=O)(=O)Nc1ccc...),Compound-41 (COc1cc2nccc(Oc3ccc...),57.967,28.3
+COLO 741,Skin,2,Elesclomol,AZD8055,56.856,28.3
+COLO 741,Skin,3,Compound-15 (CC1(C)CCC(c2ccc(Cl...),AZD8055,53.124,28.3
+NCI-H1975,Lung,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Elesclomol,54.797,28.3
+NCI-H1975,Lung,2,Bortezomib,Sorafenib,50.177,11.3
+NCI-H1975,Lung,3,Compound-22 (CCC1(O)CC2CN(CCc3c...),Elesclomol,49.483,28.3
+NCI-H1437,Lung,1,Elesclomol,Tipifarnib,48.812,28.3
+NCI-H1437,Lung,2,Erlotinib,Compound-04 (CC(=Cc1csc(C)n1)C1...),47.554,28.3
+NCI-H1437,Lung,3,Compound-05 (CC(=O)Nc1cccc(-n2c...),Compound-35 (COC(=O)c1ccc2c(c1)...),45.636,28.3
+RVH-421,Skin,1,Palbociclib,Compound-71 (Nc1cccc2c1CN(C1CCC...),84.948,28.3
+RVH-421,Skin,2,Compound-68 (NC(=O)c1ccc(N(C(N)...),Compound-71 (Nc1cccc2c1CN(C1CCC...),75.071,28.3
+RVH-421,Skin,3,Palbociclib,Compound-35 (COC(=O)c1ccc2c(c1)...),73.94,28.3
+SK-MEL-28,Skin,1,MK-2206,Compound-77 (O=C(Nc1cccc(Cl)c1)...),75.366,28.3
+SK-MEL-28,Skin,2,Tipifarnib,MK-2206,66.69,28.3
+SK-MEL-28,Skin,3,Miransertib,Tipifarnib,65.913,28.3
+OVCAR-4,Ovary,1,Elesclomol,Compound-61 (Cn1cnc2c(F)c(Nc3cc...),50.929,28.3
+OVCAR-4,Ovary,2,Compound-61 (Cn1cnc2c(F)c(Nc3cc...),Compound-68 (NC(=O)c1ccc(N(C(N)...),49.005,28.3
+OVCAR-4,Ovary,3,Elesclomol,Compound-68 (NC(=O)c1ccc(N(C(N)...),44.142,28.3
+MDA-MB-157,Breast,1,Tipifarnib,Compound-77 (O=C(Nc1cccc(Cl)c1)...),51.129,28.3
+MDA-MB-157,Breast,2,Tipifarnib,MK-2206,48.32,28.3
+MDA-MB-157,Breast,3,Compound-66 (NC(=O)N1CCC(CC(=O)...),Compound-77 (O=C(Nc1cccc(Cl)c1)...),43.713,28.3
+HCC1806,Breast,1,Elesclomol,MK-2206,81.42,28.3
+HCC1806,Breast,2,Elesclomol,Compound-77 (O=C(Nc1cccc(Cl)c1)...),76.247,28.3
+HCC1806,Breast,3,Compound-35 (COC(=O)c1ccc2c(c1)...),AZD8055,74.67,28.3
+COLO 829,Skin,1,Compound-58 (Cc1cnc(-c2cnc(NCCN...),MK-2206,85.016,28.3
+COLO 829,Skin,2,MK-2206,Compound-86 (Oc1cccc(-c2nc(N3CC...),82.816,28.3
+COLO 829,Skin,3,AZD8055,MK-2206,81.098,28.3
+786-0,Kidney,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),AZD8055,47.937,28.3
+786-0,Kidney,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-16 (CC1(COc2ccc3c(c2)n...),45.28,28.3
+786-0,Kidney,3,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Miransertib,44.357,28.3
+SW-620,Large_Intestine,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Tipifarnib,76.313,28.3
+SW-620,Large_Intestine,2,Compound-18 (CCC(CC#N)OC(=O)NC(...),Tipifarnib,69.832,28.3
+SW-620,Large_Intestine,3,Compound-18 (CCC(CC#N)OC(=O)NC(...),Compound-72 (Nc1ccccc1NC(=O)c1c...),63.631,28.3
+SF-268,Central_Nervous_System,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Tipifarnib,82.786,28.3
+SF-268,Central_Nervous_System,2,Palbociclib,Compound-15 (CC1(C)CCC(c2ccc(Cl...),77.462,28.3
+SF-268,Central_Nervous_System,3,Compound-61 (Cn1cnc2c(F)c(Nc3cc...),Tipifarnib,75.091,28.3
+A2780,Ovary,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-51 (Cc1cc(Nc2cc(N3CCN(...),80.415,28.3
+A2780,Ovary,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-16 (CC1(COc2ccc3c(c2)n...),70.897,28.3
+A2780,Ovary,3,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Tipifarnib,69.413,28.3
+SKMES1,Lung,1,Tipifarnib,Compound-77 (O=C(Nc1cccc(Cl)c1)...),47.081,28.3
+SKMES1,Lung,2,Compound-68 (NC(=O)c1ccc(N(C(N)...),Compound-77 (O=C(Nc1cccc(Cl)c1)...),46.871,28.3
+SKMES1,Lung,3,Tipifarnib,Compound-68 (NC(=O)c1ccc(N(C(N)...),44.308,28.3
+HCC70,Breast,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-16 (CC1(COc2ccc3c(c2)n...),50.363,28.3
+HCC70,Breast,2,Elesclomol,Compound-48 (CS(=O)(=O)c1ccc(C(...),42.056,28.3
+HCC70,Breast,3,Compound-15 (CC1(C)CCC(c2ccc(Cl...),AZD8055,41.95,28.3
+SW900,Lung,1,Compound-18 (CCC(CC#N)OC(=O)NC(...),Tipifarnib,42.568,28.3
+SW900,Lung,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Tipifarnib,41.097,28.3
+SW900,Lung,3,Compound-18 (CCC(CC#N)OC(=O)NC(...),Compound-72 (Nc1ccccc1NC(=O)c1c...),39.584,28.3
+SW948,Large_Intestine,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-16 (CC1(COc2ccc3c(c2)n...),93.545,28.3
+SW948,Large_Intestine,2,Crizotinib,Compound-15 (CC1(C)CCC(c2ccc(Cl...),86.959,14.7
+SW948,Large_Intestine,3,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-77 (O=C(Nc1cccc(Cl)c1)...),86.381,28.3
+A549,Lung,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Tipifarnib,62.055,28.3
+A549,Lung,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-16 (CC1(COc2ccc3c(c2)n...),53.951,28.3
+A549,Lung,3,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-48 (CS(=O)(=O)c1ccc(C(...),47.915,28.3
+OVCAR-8,Ovary,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),AZD8055,50.11,28.3
+OVCAR-8,Ovary,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-16 (CC1(COc2ccc3c(c2)n...),46.054,28.3
+OVCAR-8,Ovary,3,Palbociclib,Compound-15 (CC1(C)CCC(c2ccc(Cl...),42.611,28.3
+HCC1395,Breast,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-16 (CC1(COc2ccc3c(c2)n...),58.479,28.3
+HCC1395,Breast,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),AZD8055,53.746,28.3
+HCC1395,Breast,3,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-48 (CS(=O)(=O)c1ccc(C(...),51.604,28.3
+L-1236,Haematopoietic_And_Lymphoid_Tissue,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-28 (CCN(CC)C(=S)SSC(=S...),57.039,28.3
+L-1236,Haematopoietic_And_Lymphoid_Tissue,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Miransertib,55.47,28.3
+L-1236,Haematopoietic_And_Lymphoid_Tissue,3,Compound-28 (CCN(CC)C(=S)SSC(=S...),Compound-41 (COc1cc2nccc(Oc3ccc...),52.326,28.3
+EKVX,Lung,1,Palbociclib,Compound-21 (CCC1(O)C(=O)OCc2c1...),41.144,28.3
+EKVX,Lung,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Tipifarnib,37.589,28.3
+EKVX,Lung,3,Palbociclib,Compound-15 (CC1(C)CCC(c2ccc(Cl...),36.702,28.3
+CAOV3,Ovary,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-51 (Cc1cc(Nc2cc(N3CCN(...),75.261,28.3
+CAOV3,Ovary,2,Compound-18 (CCC(CC#N)OC(=O)NC(...),Compound-48 (CS(=O)(=O)c1ccc(C(...),67.497,28.3
+CAOV3,Ovary,3,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-48 (CS(=O)(=O)c1ccc(C(...),67.219,28.3
+KMS-11,Haematopoietic_And_Lymphoid_Tissue,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-25 (CCCCCCCCCCCC1=C(O)...),83.204,28.3
+KMS-11,Haematopoietic_And_Lymphoid_Tissue,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-51 (Cc1cc(Nc2cc(N3CCN(...),81.413,28.3
+KMS-11,Haematopoietic_And_Lymphoid_Tissue,3,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-64 (N#CCC(C1CCCC1)n1cc...),79.136,28.3
+NCI-H2291,Lung,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-16 (CC1(COc2ccc3c(c2)n...),46.319,28.3
+NCI-H2291,Lung,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),AZD8055,45.325,28.3
+NCI-H2291,Lung,3,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Tipifarnib,39.027,28.3
+TCCSUP,Urinary_Tract,1,Tipifarnib,MK-2206,60.94,28.3
+TCCSUP,Urinary_Tract,2,Erlotinib,Compound-23 (CCC1(O)CC2CN(CCc3c...),60.337,28.3
+TCCSUP,Urinary_Tract,3,Tipifarnib,Compound-77 (O=C(Nc1cccc(Cl)c1)...),59.517,28.3
+HT-1376,Urinary_Tract,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Tipifarnib,84.682,28.3
+HT-1376,Urinary_Tract,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-51 (Cc1cc(Nc2cc(N3CCN(...),79.886,28.3
+HT-1376,Urinary_Tract,3,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-16 (CC1(COc2ccc3c(c2)n...),77.15,28.3
+SK-MEL-5,Skin,1,Elesclomol,Compound-61 (Cn1cnc2c(F)c(Nc3cc...),101.031,28.3
+SK-MEL-5,Skin,2,Compound-35 (COC(=O)c1ccc2c(c1)...),Compound-61 (Cn1cnc2c(F)c(Nc3cc...),99.53,28.3
+SK-MEL-5,Skin,3,Compound-35 (COC(=O)c1ccc2c(c1)...),Compound-68 (NC(=O)c1ccc(N(C(N)...),96.687,28.3
+NCI-H1703,Lung,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Tipifarnib,54.423,28.3
+NCI-H1703,Lung,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Miransertib,53.826,28.3
+NCI-H1703,Lung,3,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-28 (CCN(CC)C(=S)SSC(=S...),53.159,28.3
+LOX IMVI,Skin,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-25 (CCCCCCCCCCCC1=C(O)...),98.247,28.3
+LOX IMVI,Skin,2,Compound-18 (CCC(CC#N)OC(=O)NC(...),Compound-25 (CCCCCCCCCCCC1=C(O)...),98.041,28.3
+LOX IMVI,Skin,3,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-21 (CCC1(O)C(=O)OCc2c1...),93.259,28.3
+JMSU-1,Urinary_Tract,1,Elesclomol,AZD8055,76.311,28.3
+JMSU-1,Urinary_Tract,2,Elesclomol,Compound-86 (Oc1cccc(-c2nc(N3CC...),65.862,28.3
+JMSU-1,Urinary_Tract,3,Elesclomol,Compound-58 (Cc1cnc(-c2cnc(NCCN...),65.24,28.3
+L-428,Haematopoietic_And_Lymphoid_Tissue,1,Compound-22 (CCC1(O)CC2CN(CCc3c...),Compound-58 (Cc1cnc(-c2cnc(NCCN...),48.216,28.3
+L-428,Haematopoietic_And_Lymphoid_Tissue,2,Compound-22 (CCC1(O)CC2CN(CCc3c...),Compound-86 (Oc1cccc(-c2nc(N3CC...),42.866,28.3
+L-428,Haematopoietic_And_Lymphoid_Tissue,3,Bortezomib,Sorafenib,39.393,11.3
+A427,Lung,1,Compound-16 (CC1(COc2ccc3c(c2)n...),Compound-23 (CCC1(O)CC2CN(CCc3c...),48.146,28.3
+A427,Lung,2,Compound-14 (CC1(C(=O)Nc2ccc(F)...),Compound-77 (O=C(Nc1cccc(Cl)c1)...),44.059,28.3
+A427,Lung,3,Compound-23 (CCC1(O)CC2CN(CCc3c...),Tipifarnib,43.524,28.3
+MDA-MB-175-VII,Breast,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-51 (Cc1cc(Nc2cc(N3CCN(...),79.772,28.3
+MDA-MB-175-VII,Breast,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-49 (C[C@H]1C[C@H](C)C(...),70.961,28.3
+MDA-MB-175-VII,Breast,3,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-77 (O=C(Nc1cccc(Cl)c1)...),69.314,28.3
+MDA-MB-231,Breast,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-16 (CC1(COc2ccc3c(c2)n...),59.733,28.3
+MDA-MB-231,Breast,2,Palbociclib,Compound-15 (CC1(C)CCC(c2ccc(Cl...),55.734,28.3
+MDA-MB-231,Breast,3,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Tipifarnib,53.276,28.3
+PC-9,Lung,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-61 (Cn1cnc2c(F)c(Nc3cc...),83.677,28.3
+PC-9,Lung,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-71 (Nc1cccc2c1CN(C1CCC...),81.838,28.3
+PC-9,Lung,3,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-25 (CCCCCCCCCCCC1=C(O)...),80.353,28.3
+CAMA-1,Breast,1,Tipifarnib,MK-2206,62.004,28.3
+CAMA-1,Breast,2,Tipifarnib,Compound-77 (O=C(Nc1cccc(Cl)c1)...),60.783,28.3
+CAMA-1,Breast,3,Erlotinib,Compound-77 (O=C(Nc1cccc(Cl)c1)...),58.402,28.3
+NCI-H2126,Lung,1,Compound-49 (C[C@H]1C[C@H](C)C(...),Compound-78 (O=C(O)C1(Cc2cccc(N...),61.629,28.3
+NCI-H2126,Lung,2,Compound-23 (CCC1(O)CC2CN(CCc3c...),MK-2206,59.763,28.3
+NCI-H2126,Lung,3,Compound-23 (CCC1(O)CC2CN(CCc3c...),Compound-43 (COc1ccc(-c2cc3c(C)...),57.187,28.3
+A2058,Skin,1,Compound-16 (CC1(COc2ccc3c(c2)n...),Compound-23 (CCC1(O)CC2CN(CCc3c...),86.186,28.3
+A2058,Skin,2,Compound-33 (CN1CCN(c2ccc3c(c2)...),Compound-48 (CS(=O)(=O)c1ccc(C(...),85.678,28.3
+A2058,Skin,3,Compound-23 (CCC1(O)CC2CN(CCc3c...),Compound-48 (CS(=O)(=O)c1ccc(C(...),82.49,28.3
+KATO III,Stomach,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Tipifarnib,69.086,28.3
+KATO III,Stomach,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-21 (CCC1(O)C(=O)OCc2c1...),61.759,28.3
+KATO III,Stomach,3,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-16 (CC1(COc2ccc3c(c2)n...),58.62,28.3
+BFTC-905,Urinary_Tract,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-51 (Cc1cc(Nc2cc(N3CCN(...),85.001,28.3
+BFTC-905,Urinary_Tract,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-77 (O=C(Nc1cccc(Cl)c1)...),81.251,28.3
+BFTC-905,Urinary_Tract,3,Compound-51 (Cc1cc(Nc2cc(N3CCN(...),Compound-77 (O=C(Nc1cccc(Cl)c1)...),74.712,28.3
+SKMEL30,Skin,1,Compound-23 (CCC1(O)CC2CN(CCc3c...),MK-2206,93.392,28.3
+SKMEL30,Skin,2,Compound-23 (CCC1(O)CC2CN(CCc3c...),Compound-77 (O=C(Nc1cccc(Cl)c1)...),76.698,28.3
+SKMEL30,Skin,3,Compound-16 (CC1(COc2ccc3c(c2)n...),Compound-23 (CCC1(O)CC2CN(CCc3c...),75.864,28.3
+SK-OV-3,Ovary,1,Compound-22 (CCC1(O)CC2CN(CCc3c...),Compound-58 (Cc1cnc(-c2cnc(NCCN...),41.374,28.3
+SK-OV-3,Ovary,2,Compound-22 (CCC1(O)CC2CN(CCc3c...),Compound-86 (Oc1cccc(-c2nc(N3CC...),38.798,28.3
+SK-OV-3,Ovary,3,Compound-58 (Cc1cnc(-c2cnc(NCCN...),Compound-78 (O=C(O)C1(Cc2cccc(N...),38.68,28.3
+RPMI-8226,Haematopoietic_And_Lymphoid_Tissue,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-27 (CCCS(=O)(=O)Nc1ccc...),67.865,28.3
+RPMI-8226,Haematopoietic_And_Lymphoid_Tissue,2,Compound-27 (CCCS(=O)(=O)Nc1ccc...),Compound-41 (COc1cc2nccc(Oc3ccc...),61.236,28.3
+RPMI-8226,Haematopoietic_And_Lymphoid_Tissue,3,Compound-09 (CC(C)C1=CC(=C2NNC(...),Compound-15 (CC1(C)CCC(c2ccc(Cl...),58.495,28.3
+SW403,Large_Intestine,1,Palbociclib,Tipifarnib,54.697,28.3
+SW403,Large_Intestine,2,Compound-48 (CS(=O)(=O)c1ccc(C(...),Tipifarnib,54.218,28.3
+SW403,Large_Intestine,3,Compound-33 (CN1CCN(c2ccc3c(c2)...),Tipifarnib,52.762,28.3
+HOP-92,Lung,1,Palbociclib,Compound-15 (CC1(C)CCC(c2ccc(Cl...),59.867,28.3
+HOP-92,Lung,2,Elesclomol,Compound-61 (Cn1cnc2c(F)c(Nc3cc...),58.631,28.3
+HOP-92,Lung,3,Elesclomol,Compound-68 (NC(=O)c1ccc(N(C(N)...),58.311,28.3
+NCI-H322,Lung,1,Compound-18 (CCC(CC#N)OC(=O)NC(...),Compound-77 (O=C(Nc1cccc(Cl)c1)...),78.163,28.3
+NCI-H322,Lung,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-77 (O=C(Nc1cccc(Cl)c1)...),78.092,28.3
+NCI-H322,Lung,3,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-49 (C[C@H]1C[C@H](C)C(...),77.066,28.3
+MDA-MB-468,Breast,1,Erlotinib,Compound-23 (CCC1(O)CC2CN(CCc3c...),46.139,28.3
+MDA-MB-468,Breast,2,Compound-41 (COc1cc2nccc(Oc3ccc...),Tipifarnib,42.939,28.3
+MDA-MB-468,Breast,3,Miransertib,Tipifarnib,42.734,28.3
+CAL-51,Breast,1,Palbociclib,Tipifarnib,62.703,28.3
+CAL-51,Breast,2,Miransertib,Tipifarnib,59.908,28.3
+CAL-51,Breast,3,AZD8055,Tipifarnib,57.67,28.3
+HCC1954,Breast,1,Elesclomol,Compound-58 (Cc1cnc(-c2cnc(NCCN...),53.952,28.3
+HCC1954,Breast,2,Elesclomol,Compound-86 (Oc1cccc(-c2nc(N3CC...),53.404,28.3
+HCC1954,Breast,3,Compound-22 (CCC1(O)CC2CN(CCc3c...),Compound-58 (Cc1cnc(-c2cnc(NCCN...),50.066,28.3
+NCI-H358,Lung,1,Elesclomol,Compound-61 (Cn1cnc2c(F)c(Nc3cc...),42.647,28.3
+NCI-H358,Lung,2,Elesclomol,Compound-68 (NC(=O)c1ccc(N(C(N)...),37.091,28.3
+NCI-H358,Lung,3,Compound-21 (CCC1(O)C(=O)OCc2c1...),Compound-61 (Cn1cnc2c(F)c(Nc3cc...),36.602,28.3
+HOP-62,Lung,1,Compound-61 (Cn1cnc2c(F)c(Nc3cc...),Compound-68 (NC(=O)c1ccc(N(C(N)...),63.539,28.3
+HOP-62,Lung,2,Palbociclib,Compound-15 (CC1(C)CCC(c2ccc(Cl...),59.604,28.3
+HOP-62,Lung,3,Elesclomol,Compound-61 (Cn1cnc2c(F)c(Nc3cc...),56.907,28.3
+MDA-MB-415,Breast,1,Erlotinib,Compound-04 (CC(=Cc1csc(C)n1)C1...),33.834,28.3
+MDA-MB-415,Breast,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Tipifarnib,33.479,28.3
+MDA-MB-415,Breast,3,Compound-22 (CCC1(O)CC2CN(CCc3c...),Compound-58 (Cc1cnc(-c2cnc(NCCN...),32.011,28.3
+AGS,Stomach,1,Erlotinib,Compound-04 (CC(=Cc1csc(C)n1)C1...),28.401,28.3
+AGS,Stomach,2,Compound-05 (CC(=O)Nc1cccc(-n2c...),Compound-16 (CC1(COc2ccc3c(c2)n...),25.632,28.3
+AGS,Stomach,3,Erlotinib,Compound-05 (CC(=O)Nc1cccc(-n2c...),25.617,28.3
+NCI-H1793,Lung,1,Elesclomol,Compound-61 (Cn1cnc2c(F)c(Nc3cc...),61.786,28.3
+NCI-H1793,Lung,2,Palbociclib,Elesclomol,60.764,28.3
+NCI-H1793,Lung,3,Elesclomol,Compound-68 (NC(=O)c1ccc(N(C(N)...),58.429,28.3
+NCI-H1563,Lung,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-16 (CC1(COc2ccc3c(c2)n...),78.023,28.3
+NCI-H1563,Lung,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),AZD8055,76.888,28.3
+NCI-H1563,Lung,3,Compound-09 (CC(C)C1=CC(=C2NNC(...),Compound-35 (COC(=O)c1ccc2c(c1)...),76.242,28.3
+647V,Urinary_Tract,1,Miransertib,Tipifarnib,49.977,28.3
+647V,Urinary_Tract,2,Lapatinib,Tipifarnib,49.956,25.3
+647V,Urinary_Tract,3,Tipifarnib,MK-2206,48.697,28.3
+NCIH23,Lung,1,Compound-61 (Cn1cnc2c(F)c(Nc3cc...),Tipifarnib,62.095,28.3
+NCIH23,Lung,2,Compound-51 (Cc1cc(Nc2cc(N3CCN(...),Compound-61 (Cn1cnc2c(F)c(Nc3cc...),57.563,28.3
+NCIH23,Lung,3,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Tipifarnib,55.418,28.3
+CAL-148,Breast,1,Elesclomol,AZD8055,60.822,28.3
+CAL-148,Breast,2,AZD8055,MK-2206,57.085,28.3
+CAL-148,Breast,3,Compound-15 (CC1(C)CCC(c2ccc(Cl...),AZD8055,56.508,28.3
+ES2,Ovary,1,Miransertib,Tipifarnib,80.937,28.3
+ES2,Ovary,2,Compound-61 (Cn1cnc2c(F)c(Nc3cc...),Tipifarnib,80.303,28.3
+ES2,Ovary,3,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Tipifarnib,77.403,28.3
+MDA-MB-453,Breast,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-51 (Cc1cc(Nc2cc(N3CCN(...),67.415,28.3
+MDA-MB-453,Breast,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-49 (C[C@H]1C[C@H](C)C(...),63.244,28.3
+MDA-MB-453,Breast,3,Compound-18 (CCC(CC#N)OC(=O)NC(...),Compound-77 (O=C(Nc1cccc(Cl)c1)...),62.682,28.3
+IPC-298,Skin,1,Compound-09 (CC(C)C1=CC(=C2NNC(...),Compound-68 (NC(=O)c1ccc(N(C(N)...),78.264,28.3
+IPC-298,Skin,2,Tipifarnib,Compound-68 (NC(=O)c1ccc(N(C(N)...),77.781,28.3
+IPC-298,Skin,3,Compound-48 (CS(=O)(=O)c1ccc(C(...),Compound-68 (NC(=O)c1ccc(N(C(N)...),76.734,28.3
+BT-474,Breast,1,Tipifarnib,Compound-77 (O=C(Nc1cccc(Cl)c1)...),26.873,28.3
+BT-474,Breast,2,Compound-51 (Cc1cc(Nc2cc(N3CCN(...),Compound-77 (O=C(Nc1cccc(Cl)c1)...),23.204,28.3
+BT-474,Breast,3,Compound-18 (CCC(CC#N)OC(=O)NC(...),Compound-77 (O=C(Nc1cccc(Cl)c1)...),22.621,28.3
+HCC1569,Breast,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),AZD8055,66.734,28.3
+HCC1569,Breast,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Elesclomol,63.412,28.3
+HCC1569,Breast,3,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-16 (CC1(COc2ccc3c(c2)n...),63.391,28.3
+MDA-MB-361,Breast,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-16 (CC1(COc2ccc3c(c2)n...),47.281,28.3
+MDA-MB-361,Breast,2,Compound-09 (CC(C)C1=CC(=C2NNC(...),Compound-15 (CC1(C)CCC(c2ccc(Cl...),44.955,28.3
+MDA-MB-361,Breast,3,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Tipifarnib,44.774,28.3
+RKO,Large_Intestine,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-49 (C[C@H]1C[C@H](C)C(...),82.593,28.3
+RKO,Large_Intestine,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-51 (Cc1cc(Nc2cc(N3CCN(...),81.53,28.3
+RKO,Large_Intestine,3,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-77 (O=C(Nc1cccc(Cl)c1)...),80.174,28.3
+LOVO,Large_Intestine,1,Tipifarnib,Compound-71 (Nc1cccc2c1CN(C1CCC...),46.63,28.3
+LOVO,Large_Intestine,2,Compound-51 (Cc1cc(Nc2cc(N3CCN(...),Compound-71 (Nc1cccc2c1CN(C1CCC...),44.795,28.3
+LOVO,Large_Intestine,3,Palbociclib,Compound-51 (Cc1cc(Nc2cc(N3CCN(...),42.165,28.3
+22Rv1,Prostate,1,Palbociclib,Compound-71 (Nc1cccc2c1CN(C1CCC...),85.32,28.3
+22Rv1,Prostate,2,Compound-61 (Cn1cnc2c(F)c(Nc3cc...),Compound-71 (Nc1cccc2c1CN(C1CCC...),78.677,28.3
+22Rv1,Prostate,3,Compound-68 (NC(=O)c1ccc(N(C(N)...),Compound-71 (Nc1cccc2c1CN(C1CCC...),74.698,28.3
+SW48,Large_Intestine,1,Elesclomol,Compound-63 (Cn1nnc2c(C(N)=O)nc...),18.506,28.3
+SW48,Large_Intestine,2,Tipifarnib,Compound-63 (Cn1nnc2c(C(N)=O)nc...),16.506,28.3
+SW48,Large_Intestine,3,Compound-23 (CCC1(O)CC2CN(CCc3c...),Tipifarnib,13.875,28.3
+IGROV1,Ovary,1,Compound-61 (Cn1cnc2c(F)c(Nc3cc...),Tipifarnib,64.279,28.3
+IGROV1,Ovary,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Tipifarnib,63.507,28.3
+IGROV1,Ovary,3,Compound-25 (CCCCCCCCCCCC1=C(O)...),Tipifarnib,54.658,28.3
+COLO 792,Skin,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-27 (CCCS(=O)(=O)Nc1ccc...),94.466,28.3
+COLO 792,Skin,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Dasatinib,89.004,29.0
+COLO 792,Skin,3,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Miransertib,82.961,28.3
+KM12,Large_Intestine,1,Compound-22 (CCC1(O)CC2CN(CCc3c...),Compound-58 (Cc1cnc(-c2cnc(NCCN...),39.384,28.3
+KM12,Large_Intestine,2,Erlotinib,Compound-22 (CCC1(O)CC2CN(CCc3c...),38.973,28.3
+KM12,Large_Intestine,3,Compound-49 (C[C@H]1C[C@H](C)C(...),Compound-66 (NC(=O)N1CCC(CC(=O)...),36.088,28.3
+HCT116,Large_Intestine,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-51 (Cc1cc(Nc2cc(N3CCN(...),74.607,28.3
+HCT116,Large_Intestine,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-49 (C[C@H]1C[C@H](C)C(...),72.026,28.3
+HCT116,Large_Intestine,3,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-77 (O=C(Nc1cccc(Cl)c1)...),70.379,28.3
+MeWo,Skin,1,Erlotinib,Compound-61 (Cn1cnc2c(F)c(Nc3cc...),96.928,28.3
+MeWo,Skin,2,Miransertib,Compound-74 (Nc1nc(F)nc2c1ncn2C...),91.116,28.3
+MeWo,Skin,3,Erlotinib,Compound-74 (Nc1nc(F)nc2c1ncn2C...),89.667,28.3
+HCT-15,Large_Intestine,1,Compound-61 (Cn1cnc2c(F)c(Nc3cc...),Compound-68 (NC(=O)c1ccc(N(C(N)...),50.346,28.3
+HCT-15,Large_Intestine,2,Elesclomol,Compound-68 (NC(=O)c1ccc(N(C(N)...),48.625,28.3
+HCT-15,Large_Intestine,3,Palbociclib,Compound-09 (CC(C)C1=CC(=C2NNC(...),45.981,28.3
+DLD1,Large_Intestine,1,Palbociclib,Tipifarnib,82.649,28.3
+DLD1,Large_Intestine,2,Miransertib,Tipifarnib,82.638,28.3
+DLD1,Large_Intestine,3,Compound-28 (CCN(CC)C(=S)SSC(=S...),Tipifarnib,77.932,28.3
+OVCAR-5,Ovary,1,Elesclomol,Compound-86 (Oc1cccc(-c2nc(N3CC...),49.479,28.3
+OVCAR-5,Ovary,2,Elesclomol,Compound-58 (Cc1cnc(-c2cnc(NCCN...),49.264,28.3
+OVCAR-5,Ovary,3,Elesclomol,AZD8055,47.921,28.3
+SK-MEL-2,Skin,1,Compound-48 (CS(=O)(=O)c1ccc(C(...),Tipifarnib,76.964,28.3
+SK-MEL-2,Skin,2,Compound-48 (CS(=O)(=O)c1ccc(C(...),Compound-77 (O=C(Nc1cccc(Cl)c1)...),76.27,28.3
+SK-MEL-2,Skin,3,Crizotinib,Compound-77 (O=C(Nc1cccc(Cl)c1)...),75.742,14.7
+SMS-CTR,Soft_Tissue,1,Palbociclib,MK-2206,74.077,28.3
+SMS-CTR,Soft_Tissue,2,AZD8055,MK-2206,70.278,28.3
+SMS-CTR,Soft_Tissue,3,MK-2206,Compound-74 (Nc1nc(F)nc2c1ncn2C...),67.135,28.3
+PA1,Ovary,1,Compound-51 (Cc1cc(Nc2cc(N3CCN(...),Compound-71 (Nc1cccc2c1CN(C1CCC...),87.326,28.3
+PA1,Ovary,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-71 (Nc1cccc2c1CN(C1CCC...),80.499,28.3
+PA1,Ovary,3,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-51 (Cc1cc(Nc2cc(N3CCN(...),78.58,28.3
+SUM149PT,Breast,1,Elesclomol,AZD8055,65.985,28.3
+SUM149PT,Breast,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),AZD8055,60.968,28.3
+SUM149PT,Breast,3,Elesclomol,Compound-86 (Oc1cccc(-c2nc(N3CC...),59.372,28.3
+SUM52PE,Breast,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-27 (CCCS(=O)(=O)Nc1ccc...),45.046,28.3
+SUM52PE,Breast,2,Compound-27 (CCCS(=O)(=O)Nc1ccc...),Compound-58 (Cc1cnc(-c2cnc(NCCN...),37.279,28.3
+SUM52PE,Breast,3,Compound-09 (CC(C)C1=CC(=C2NNC(...),Compound-15 (CC1(C)CCC(c2ccc(Cl...),37.033,28.3
+UWB1289,Ovary,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-51 (Cc1cc(Nc2cc(N3CCN(...),61.529,28.3
+UWB1289,Ovary,2,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-33 (CN1CCN(c2ccc3c(c2)...),52.265,28.3
+UWB1289,Ovary,3,Compound-15 (CC1(C)CCC(c2ccc(Cl...),Compound-16 (CC1(COc2ccc3c(c2)n...),47.868,28.3
+C75,Large_Intestine,1,Compound-23 (CCC1(O)CC2CN(CCc3c...),Elesclomol,78.943,28.3
+C75,Large_Intestine,2,Compound-23 (CCC1(O)CC2CN(CCc3c...),Compound-35 (COC(=O)c1ccc2c(c1)...),77.497,28.3
+C75,Large_Intestine,3,Compound-15 (CC1(C)CCC(c2ccc(Cl...),AZD8055,76.381,28.3
+U-HO1,Haematopoietic_And_Lymphoid_Tissue,1,Elesclomol,Compound-48 (CS(=O)(=O)c1ccc(C(...),71.84,28.3
+U-HO1,Haematopoietic_And_Lymphoid_Tissue,2,Elesclomol,Compound-86 (Oc1cccc(-c2nc(N3CC...),70.464,28.3
+U-HO1,Haematopoietic_And_Lymphoid_Tissue,3,Elesclomol,Compound-68 (NC(=O)c1ccc(N(C(N)...),70.174,28.3
+Rh36,Soft_Tissue,1,Elesclomol,AZD8055,61.542,28.3
+Rh36,Soft_Tissue,2,Palbociclib,Elesclomol,58.778,28.3
+Rh36,Soft_Tissue,3,Palbociclib,AZD8055,57.313,28.3
+MFM-223,Breast,1,Compound-15 (CC1(C)CCC(c2ccc(Cl...),AZD8055,62.394,28.3
+MFM-223,Breast,2,Compound-27 (CCCS(=O)(=O)Nc1ccc...),Compound-41 (COc1cc2nccc(Oc3ccc...),61.392,28.3
+MFM-223,Breast,3,Idelalisib,Compound-27 (CCCS(=O)(=O)Nc1ccc...),56.885,27.7

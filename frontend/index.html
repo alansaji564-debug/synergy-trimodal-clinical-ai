@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Tri-Modal Cancer Drug Synergy AI</title>
+  <title>Tri-Modal Oncology Synergy & Clinical Safety AI</title>
   <style>
     :root {
-      --bg: #070b14;
-      --card: rgba(17, 24, 39, 0.88);
-      --border: rgba(148, 163, 184, 0.16);
-      --input: #162033;
-      --text: #f8fafc;
+      --bg: #0b1120;
+      --card: #111827;
+      --border: #1f2937;
+      --input: #1e293b;
+      --text: #f1f5f9;
       --muted: #94a3b8;
       --emerald: #10b981;
       --emerald-dark: #064e3b;
@@ -18,20 +18,13 @@
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      min-height: 100vh;
-      background-color: var(--bg);
-      background-image:
-        radial-gradient(circle at 12% 8%, rgba(16, 185, 129, 0.15), transparent 42%),
-        radial-gradient(circle at 88% 12%, rgba(79, 70, 229, 0.16), transparent 45%),
-        radial-gradient(circle at 50% 100%, rgba(14, 165, 233, 0.08), transparent 50%);
-      background-attachment: fixed;
+      background: var(--bg);
       color: var(--text);
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       line-height: 1.5;
     }
     header {
-      background: rgba(17, 24, 39, 0.92);
-      backdrop-filter: blur(10px);
+      background: rgba(17, 24, 39, 0.95);
       border-bottom: 1px solid var(--border);
       padding: 16px 24px;
       position: sticky;
@@ -39,7 +32,7 @@
       z-index: 10;
     }
     .header-inner {
-      max-width: 1220px;
+      max-width: 1280px;
       margin: 0 auto;
       display: flex;
       justify-content: space-between;
@@ -59,22 +52,21 @@
       font-weight: 600;
     }
     .container {
-      max-width: 1220px;
+      max-width: 1280px;
       margin: 28px auto;
       padding: 0 24px;
       display: grid;
-      grid-template-columns: 1fr 1.4fr;
+      grid-template-columns: 1fr 1.55fr;
       gap: 24px;
     }
-    @media (max-width: 900px) { .container { grid-template-columns: 1fr; } }
+    @media (max-width: 960px) { .container { grid-template-columns: 1fr; } }
     .stack { display: flex; flex-direction: column; gap: 24px; }
     .card {
       background: var(--card);
-      backdrop-filter: blur(8px);
       border: 1px solid var(--border);
       border-radius: 16px;
       padding: 24px;
-      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
     }
     .card h2 { font-size: 1.05rem; margin-bottom: 16px; color: #fff; }
     .field { margin-bottom: 14px; }
@@ -97,7 +89,17 @@
       outline: none;
     }
     select:focus { border-color: var(--emerald); }
-    .btn-row { display: flex; gap: 12px; margin-top: 18px; }
+    .checkbox-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 10px;
+      font-size: 0.82rem;
+      color: #cbd5e1;
+      cursor: pointer;
+    }
+    .checkbox-row input { accent-color: var(--emerald); width: 16px; height: 16px; }
+    .btn-row { display: flex; gap: 12px; margin-top: 16px; }
     button {
       flex: 1;
       border: none;
@@ -110,8 +112,6 @@
     button:hover { opacity: 0.9; }
     .btn-primary { background: var(--emerald); color: #022c22; }
     .btn-secondary { background: var(--indigo); color: #fff; }
-
-    /* Modality Bars */
     .bar-group { margin-bottom: 14px; }
     .bar-label {
       display: flex;
@@ -132,41 +132,49 @@
       border-radius: 999px;
       transition: width 0.35s ease;
     }
-
-    /* Score Card */
-    .score-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-    .score-row {
-      display: flex;
-      align-items: baseline;
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
       gap: 16px;
-      margin: 12px 0;
+      margin: 14px 0;
     }
-    .score-num { font-size: 3rem; font-weight: 800; color: #fff; }
-    .pill-ready {
-      font-size: 0.75rem;
-      padding: 4px 12px;
-      border-radius: 999px;
+    .metric-box {
       background: var(--input);
-      color: var(--muted);
-      font-weight: 600;
+      border: 1px solid #334155;
+      border-radius: 12px;
+      padding: 14px 16px;
     }
-    .pill-syn { background: var(--emerald-dark); color: #6ee7b7; border: 1px solid #059669; }
-    .pill-non { background: #451a03; color: #fcd34d; border: 1px solid #b45309; }
-
-    /* Fixed-Layout Recommendations Table */
+    .metric-val { font-size: 2.2rem; font-weight: 800; color: #fff; margin-top: 4px; }
+    .verdict-banner {
+      padding: 12px 16px;
+      border-radius: 10px;
+      font-size: 0.84rem;
+      margin-top: 8px;
+      background: var(--input);
+      border: 1px solid #334155;
+      color: #cbd5e1;
+    }
+    .tier-optimal { background: #064e3b; color: #6ee7b7; border-color: #059669; }
+    .tier-warning { background: #451a03; color: #fcd34d; border-color: #d97706; }
+    .tier-neutral { background: #1e293b; color: #cbd5e1; border-color: #475569; }
+    .tier-danger  { background: #450a0a; color: #fca5a5; border-color: #dc2626; }
+    .pill {
+      display: inline-block;
+      font-size: 0.72rem;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-weight: 600;
+      border: 1px solid transparent;
+    }
     table {
       width: 100%;
       border-collapse: collapse;
-      font-size: 0.82rem;
+      font-size: 0.8rem;
       table-layout: fixed;
     }
     th {
       text-align: left;
-      font-size: 0.7rem;
+      font-size: 0.68rem;
       text-transform: uppercase;
       color: var(--muted);
       padding: 10px 6px;
@@ -176,13 +184,14 @@
       padding: 10px 6px;
       border-bottom: 1px solid #1e293b;
       word-break: break-word;
-      vertical-align: top;
+      vertical-align: middle;
     }
     tr:hover td { background: rgba(30, 41, 59, 0.45); }
-    .col-rank { width: 48px; }
-    .col-drug { width: 30%; }
-    .col-score { width: 64px; }
-    .col-gate { width: 128px; }
+    .col-rank { width: 42px; }
+    .col-drug { width: 22%; }
+    .col-score { width: 62px; }
+    .col-risk { width: 68px; }
+    .col-verdict { width: 155px; }
     .rank-cell { color: var(--emerald); font-weight: 700; }
     .score-cell { color: #6ee7b7; font-weight: 700; }
     .empty-msg { text-align: center; color: var(--muted); padding: 24px; }
@@ -192,8 +201,8 @@
   <header>
     <div class="header-inner">
       <div>
-        <h1>Tri-Modal Oncology Synergy AI</h1>
-        <p class="subtitle">Gated Attention Fusion: Chemical Structure + Drug Signature (DS) + Resistance Signature (DRS)</p>
+        <h1>Tri-Modal Oncology Synergy &amp; Clinical Safety AI</h1>
+        <p class="subtitle">Efficacy (Structure + DS + DRS Gated Fusion) + Adverse-Event Safety Classifier</p>
       </div>
       <span id="statusBadge" class="badge">Connecting...</span>
     </div>
@@ -202,7 +211,7 @@
   <main class="container">
     <div class="stack">
       <section class="card">
-        <h2>1. Drug Combination Synergy Predictor</h2>
+        <h2>1. Combination Efficacy &amp; Safety Predictor</h2>
         <div class="field">
           <label>Cancer Cell Line</label>
           <select id="cellSelect"></select>
@@ -215,8 +224,12 @@
           <label>Drug B</label>
           <select id="drugBSelect"></select>
         </div>
+        <label class="checkbox-row">
+          <input type="checkbox" id="safeOnlyCheck" checked />
+          Filter screening to Low Toxicity Risk pairs (&lt; 30%)
+        </label>
         <div class="btn-row">
-          <button type="button" class="btn-primary" onclick="predictPair()">Predict Synergy</button>
+          <button type="button" class="btn-primary" onclick="predictPair()">Predict Synergy &amp; Safety</button>
           <button type="button" class="btn-secondary" onclick="recommendTop()">Screen All 3,655 Pairs</button>
         </div>
       </section>
@@ -240,20 +253,32 @@
 
     <div class="stack">
       <section class="card">
-        <div class="score-header">
-          <label style="margin:0;">Predicted Combination Score (S-Score)</label>
-          <span id="classBadge" class="pill-ready">Ready</span>
+        <div style="display:flex; justify-content:space-between; align-items:center;">
+          <h2 style="margin:0;">Clinical Decision Readiness</h2>
+          <span id="pairSubtitle" class="subtitle">Select two drugs to evaluate</span>
         </div>
-        <div class="score-row">
-          <span id="scoreDisplay" class="score-num">--</span>
-          <span id="pairSubtitle" class="subtitle">Select two drugs and click Predict Synergy</span>
+
+        <div class="metrics-grid">
+          <div class="metric-box">
+            <label style="margin:0;">Synergy Score (S-Score)</label>
+            <div id="scoreDisplay" class="metric-val">--</div>
+            <span id="synSub" class="subtitle">Threshold &gt; 10.0 = Synergistic</span>
+          </div>
+          <div class="metric-box">
+            <label style="margin:0;">Adverse-Event Risk</label>
+            <div id="riskDisplay" class="metric-val">--</div>
+            <span id="riskSub" class="subtitle">Threshold &lt; 30% = Low Risk</span>
+          </div>
         </div>
-        <p class="subtitle">Threshold: Scores &gt; 10.0 indicate strong synergistic interaction over single-agent baselines.</p>
+
+        <div id="verdictBanner" class="verdict-banner">
+          <strong>Status: Ready</strong> — Click "Predict Synergy &amp; Safety" to generate a clinical readiness verdict.
+        </div>
       </section>
 
       <section class="card">
-        <div class="score-header" style="margin-bottom:12px;">
-          <h2 style="margin:0;">Top Recommended Combinations</h2>
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+          <h2 style="margin:0;">Top Ranked Combinations</h2>
           <span id="recCellLabel" style="font-size:0.8rem; color:var(--emerald); font-weight:600;"></span>
         </div>
         <table>
@@ -262,12 +287,13 @@
               <th class="col-rank">Rank</th>
               <th class="col-drug">Drug A</th>
               <th class="col-drug">Drug B</th>
-              <th class="col-score">Score</th>
-              <th class="col-gate">Gate [S/DS/DRS]</th>
+              <th class="col-score">S-Score</th>
+              <th class="col-risk">Tox Risk</th>
+              <th class="col-verdict">Clinical Verdict</th>
             </tr>
           </thead>
           <tbody id="recTableBody">
-            <tr><td colspan="5" class="empty-msg">Click "Screen All 3,655 Pairs" to rank therapies for the selected cell line.</td></tr>
+            <tr><td colspan="6" class="empty-msg">Click "Screen All 3,655 Pairs" to rank safe &amp; synergistic combinations.</td></tr>
           </tbody>
         </table>
       </section>
@@ -275,117 +301,119 @@
   </main>
 
   <script>
-    const API_BASE_URL = 'https://synergy-trimodel-1.onrender.com';
-
-    async function init() {
-      const badge = document.getElementById('statusBadge');
-      try {
-        const hRes = await fetch(`${API_BASE_URL}/api/health`);
-        if (!hRes.ok) throw new Error('Health HTTP ' + hRes.status);
-        const health = await hRes.json();
-        badge.textContent = 'Online • ' + health.device.toUpperCase() + ' (' + health.drugs + ' Drugs, ' + health.cells + ' Cells)';
-
-        const mRes = await fetch(`${API_BASE_URL}/api/options`);
-        if (!mRes.ok) throw new Error('Options HTTP ' + mRes.status);
-        const meta = await mRes.json();
-
-        const cellSel = document.getElementById('cellSelect');
-        const dASel = document.getElementById('drugASelect');
-        const dBSel = document.getElementById('drugBSelect');
-
-        meta.cells.forEach(c => {
-          const opt = new Option(c.name + ' (' + c.tissue + ') — ' + c.depmap_id, c.id);
-          if (c.name === 'MCF7') opt.selected = true;
-          cellSel.add(opt);
-        });
-
-        meta.drugs.forEach((d, idx) => {
-          dASel.add(new Option(d.name, d.id));
-          const optB = new Option(d.name, d.id);
-          if (idx === 1) optB.selected = true;
-          dBSel.add(optB);
-        });
-      } catch (err) {
-        badge.textContent = 'Offline — Backend Unreachable';
-        badge.style.background = '#450a0a';
-        badge.style.color = '#fca5a5';
-        badge.style.borderColor = '#dc2626';
-        document.getElementById('pairSubtitle').textContent = 'Error: ' + err.message;
-      }
-    }
-
-    function updateBars(s, ds, drs) {
-      document.getElementById('barStruct').style.width = (s * 100).toFixed(1) + '%';
-      document.getElementById('valStruct').textContent = (s * 100).toFixed(1) + '%';
-      document.getElementById('barDS').style.width = (ds * 100).toFixed(1) + '%';
-      document.getElementById('valDS').textContent = (ds * 100).toFixed(1) + '%';
-      document.getElementById('barDRS').style.width = (drs * 100).toFixed(1) + '%';
-      document.getElementById('valDRS').textContent = (drs * 100).toFixed(1) + '%';
-    }
-
-    async function predictPair() {
-      try {
-        const payload = {
-          drug_a_id: parseInt(document.getElementById('drugASelect').value),
-          drug_b_id: parseInt(document.getElementById('drugBSelect').value),
-          cell_id: parseInt(document.getElementById('cellSelect').value)
-        };
-        const res = await fetch(`${API_BASE_URL}/api/predict`, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify(payload)
-        });
-        const data = await res.json();
-        if (!res.ok) { alert(JSON.stringify(data.detail)); return; }
-        document.getElementById('scoreDisplay').textContent = data.synergy_score.toFixed(2);
-        document.getElementById('pairSubtitle').textContent = data.drug_a.name + ' + ' + data.drug_b.name + ' in ' + data.cell_line.name;
-        const badge = document.getElementById('classBadge');
-        badge.textContent = data.classification;
-        badge.className = data.synergy_score > 10 ? 'pill-ready pill-syn' : 'pill-ready pill-non';
-        const g = data.gate_weights;
-        updateBars(g.structure, g.drug_signature_ds, g.resistance_signature_drs);
-      } catch (err) {
-        alert('Prediction failed: ' + err.message);
-      }
-    }
-
-    async function recommendTop() {
-      try {
-        const cell_id = parseInt(document.getElementById('cellSelect').value);
-        const res = await fetch(`${API_BASE_URL}/api/recommend`, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ cell_id, top_k: 10 })
-        });
-        const data = await res.json();
-        if (!res.ok) { alert(JSON.stringify(data.detail)); return; }
-        document.getElementById('recCellLabel').textContent = data.cell_line.name + ' (' + data.cell_line.tissue + ')';
-        const tbody = document.getElementById('recTableBody');
-        tbody.innerHTML = '';
-        data.recommendations.forEach(r => {
-          const tr = tbody.insertRow();
-          const cRank = tr.insertCell();
-          cRank.className = 'rank-cell';
-          cRank.textContent = '#' + r.rank;
-          const cDrugA = tr.insertCell();
-          cDrugA.textContent = r.drug_a;
-          const cDrugB = tr.insertCell();
-          cDrugB.textContent = r.drug_b;
-          const cScore = tr.insertCell();
-          cScore.className = 'score-cell';
-          cScore.textContent = r.synergy_score.toFixed(2);
-          const cGate = tr.insertCell();
-          cGate.className = 'subtitle';
-          cGate.textContent = '[' + r.gate_weights.structure.toFixed(2) + ' / ' +
-            r.gate_weights.ds.toFixed(2) + ' / ' +
-            r.gate_weights.drs.toFixed(2) + ']';
-        });
-      } catch (err) {
-        alert('Screening failed: ' + err.message);
-      }
-    }
-
-    init();
+async function fetchWithTimeout(url, options = {}, timeoutMs = 8000) {
+const controller = new AbortController();
+const timer = setTimeout(() => controller.abort(), timeoutMs);
+try {
+return await fetch(url, { ...options, signal: controller.signal });
+} finally {
+clearTimeout(timer);
+}
+}
+async function init() {
+const badge = document.getElementById('statusBadge');
+try {
+const hRes = await fetchWithTimeout('/api/health');
+if (!hRes.ok) throw new Error('Health HTTP ' + hRes.status);
+const health = await hRes.json();
+badge.textContent = 'Online • ' + health.device.toUpperCase() + ' • Dual Synergy + Safety Active';
+const mRes = await fetchWithTimeout('/api/options');
+if (!mRes.ok) throw new Error('Options HTTP ' + mRes.status);
+const meta = await mRes.json();
+const cellSel = document.getElementById('cellSelect');
+const dASel = document.getElementById('drugASelect');
+const dBSel = document.getElementById('drugBSelect');
+meta.cells.forEach(c => {
+const opt = new Option(c.name + ' (' + c.tissue + ') — ' + c.depmap_id, c.id);
+if (c.name === 'MCF7') opt.selected = true;
+cellSel.add(opt);
+});
+meta.drugs.forEach((d, idx) => {
+dASel.add(new Option(d.name, d.id));
+const optB = new Option(d.name, d.id);
+if (idx === 1) optB.selected = true;
+dBSel.add(optB);
+});
+} catch (err) {
+badge.textContent = 'Offline — Start Uvicorn in Terminal';
+badge.className = 'badge tier-danger';
+document.getElementById('pairSubtitle').textContent = 'Error: ' + err.message;
+}
+}
+function updateBars(s, ds, drs) {
+document.getElementById('barStruct').style.width = (s * 100).toFixed(1) + '%';
+document.getElementById('valStruct').textContent = (s * 100).toFixed(1) + '%';
+document.getElementById('barDS').style.width = (ds * 100).toFixed(1) + '%';
+document.getElementById('valDS').textContent = (ds * 100).toFixed(1) + '%';
+document.getElementById('barDRS').style.width = (drs * 100).toFixed(1) + '%';
+document.getElementById('valDRS').textContent = (drs * 100).toFixed(1) + '%';
+}
+async function predictPair() {
+try {
+const payload = {
+drug_a_id: parseInt(document.getElementById('drugASelect').value),
+drug_b_id: parseInt(document.getElementById('drugBSelect').value),
+cell_id: parseInt(document.getElementById('cellSelect').value)
+};
+const res = await fetch('/api/predict', {
+method: 'POST',
+headers: { 'Content-Type': 'application/json' },
+body: JSON.stringify(payload)
+});
+const data = await res.json();
+if (!res.ok) { alert(JSON.stringify(data.detail)); return; }
+document.getElementById('pairSubtitle').textContent = data.drug_a.name + ' + ' + data.drug_b.name + ' in ' + data.cell_line.name;
+document.getElementById('scoreDisplay').textContent = data.synergy_score.toFixed(2);
+document.getElementById('synSub').textContent = data.classification;
+document.getElementById('riskDisplay').textContent = data.safety.risk_percent.toFixed(1) + '%';
+document.getElementById('riskSub').textContent = data.safety.status;
+const banner = document.getElementById('verdictBanner');
+banner.className = 'verdict-banner tier-' + data.clinical_decision.tier;
+banner.textContent = data.clinical_decision.verdict + ' — ' + data.clinical_decision.action;
+const g = data.gate_weights;
+updateBars(g.structure, g.drug_signature_ds, g.resistance_signature_drs);
+} catch (err) {
+alert('Prediction failed: ' + err.message);
+}
+}
+async function recommendTop() {
+try {
+const cell_id = parseInt(document.getElementById('cellSelect').value);
+const safe_only = document.getElementById('safeOnlyCheck').checked;
+const res = await fetch('/api/recommend', {
+method: 'POST',
+headers: { 'Content-Type': 'application/json' },
+body: JSON.stringify({ cell_id, top_k: 10, safe_only })
+});
+const data = await res.json();
+if (!res.ok) { alert(JSON.stringify(data.detail)); return; }
+document.getElementById('recCellLabel').textContent = data.cell_line.name + (safe_only ? ' (Safe Filtered)' : ' (All Pairs)');
+const tbody = document.getElementById('recTableBody');
+tbody.innerHTML = '';
+data.recommendations.forEach(r => {
+const tr = tbody.insertRow();
+const cRank = tr.insertCell();
+cRank.className = 'rank-cell';
+cRank.textContent = '#' + r.rank;
+const cDrugA = tr.insertCell();
+cDrugA.textContent = r.drug_a;
+const cDrugB = tr.insertCell();
+cDrugB.textContent = r.drug_b;
+const cScore = tr.insertCell();
+cScore.className = 'score-cell';
+cScore.textContent = r.synergy_score.toFixed(2);
+const cRisk = tr.insertCell();
+cRisk.textContent = r.risk_percent.toFixed(1) + '%';
+const cVerdict = tr.insertCell();
+const pill = document.createElement('span');
+pill.className = 'pill tier-' + r.clinical_tier;
+pill.textContent = r.clinical_verdict;
+cVerdict.appendChild(pill);
+});
+} catch (err) {
+alert('Screening failed: ' + err.message);
+}
+}
+init();
   </script>
-</body>
-</html>
+</body> 
