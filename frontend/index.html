@@ -51,6 +51,35 @@
       border: 1px solid #059669;
       font-weight: 600;
     }
+        .kpi-strip {
+      max-width: 1280px;
+      margin: 20px auto 0;
+      padding: 0 24px;
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 12px;
+    }
+    @media (max-width: 1100px) { .kpi-strip { grid-template-columns: repeat(3, 1fr); } }
+    @media (max-width: 640px)  { .kpi-strip { grid-template-columns: repeat(2, 1fr); } }
+    .kpi-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+    .kpi-title {
+      font-size: 0.66rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+    .kpi-num {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--emerald);
+      margin: 2px 0;
+    }
+    .kpi-sub { font-size: 0.7rem; color: #cbd5e1; }
     .container {
       max-width: 1280px;
       margin: 28px auto;
@@ -154,6 +183,38 @@
       border: 1px solid #334155;
       color: #cbd5e1;
     }
+    .se-box {
+      margin-top: 12px;
+      padding: 12px 16px;
+      border-radius: 10px;
+      background: rgba(30, 41, 59, 0.65);
+      border: 1px solid #334155;
+    }
+    .se-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+    .se-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+    .se-tag {
+      font-size: 0.74rem;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: #1e293b;
+      color: #e2e8f0;
+      border: 1px solid #475569;
+    }
+    .se-tag-overlap {
+      background: #451a03;
+      color: #fcd34d;
+      border-color: #d97706;
+      font-weight: 600;
+    }
     .tier-optimal { background: #064e3b; color: #6ee7b7; border-color: #059669; }
     .tier-warning { background: #451a03; color: #fcd34d; border-color: #d97706; }
     .tier-neutral { background: #1e293b; color: #cbd5e1; border-color: #475569; }
@@ -166,6 +227,7 @@
       font-weight: 600;
       border: 1px solid transparent;
     }
+    .se-mini { font-size: 0.7rem; color: var(--muted); margin-top: 4px; }
     table {
       width: 100%;
       border-collapse: collapse;
@@ -188,10 +250,10 @@
     }
     tr:hover td { background: rgba(30, 41, 59, 0.45); }
     .col-rank { width: 42px; }
-    .col-drug { width: 22%; }
+    .col-drug { width: 20%; }
     .col-score { width: 62px; }
     .col-risk { width: 68px; }
-    .col-verdict { width: 155px; }
+    .col-verdict { width: 175px; }
     .rank-cell { color: var(--emerald); font-weight: 700; }
     .score-cell { color: #6ee7b7; font-weight: 700; }
     .empty-msg { text-align: center; color: var(--muted); padding: 24px; }
@@ -207,7 +269,38 @@
       <span id="statusBadge" class="badge">Connecting...</span>
     </div>
   </header>
-
+    <section class="kpi-strip" aria-label="Model Validation and Dataset Scale">
+    <div class="kpi-card">
+      <div class="kpi-title">R² Score (Tri-Modal)</div>
+      <div class="kpi-num">0.6977</div>
+      <div class="kpi-sub">cold_pair R²: 0.6206</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-title">Pearson Correlation</div>
+      <div class="kpi-num">0.8355</div>
+      <div class="kpi-sub">Spearman ρ: 0.6970</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-title">Synergy ROC-AUC</div>
+      <div class="kpi-num">0.8619</div>
+      <div class="kpi-sub">5-Cohort Validated</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-title">Tri-Modal Matrix</div>
+      <div class="kpi-num">614,040</div>
+      <div class="kpi-sub">3,655 pairs × 168 cells</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-title">Raw Source Rows</div>
+      <div class="kpi-num">1,432,351</div>
+      <div class="kpi-sub">DrugComb + LINCS + PRISM</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-title">Safety Triage Cutoff</div>
+      <div class="kpi-num">&lt; 30.0%</div>
+      <div class="kpi-sub">86 Drug Toxicity Profiles</div>
+    </div>
+  </section>
   <main class="container">
     <div class="stack">
       <section class="card">
@@ -274,6 +367,14 @@
         <div id="verdictBanner" class="verdict-banner">
           <strong>Status: Ready</strong> — Click "Predict Synergy &amp; Safety" to generate a clinical readiness verdict.
         </div>
+
+        <div id="sideEffectsPanel" class="se-box" style="display:none;">
+          <div class="se-header">
+            <span>Suspected Adverse-Event Phenotypes</span>
+            <span id="seSource"></span>
+          </div>
+          <div id="seTags" class="se-tags"></div>
+        </div>
       </section>
 
       <section class="card">
@@ -289,7 +390,7 @@
               <th class="col-drug">Drug B</th>
               <th class="col-score">S-Score</th>
               <th class="col-risk">Tox Risk</th>
-              <th class="col-verdict">Clinical Verdict</th>
+              <th class="col-verdict">Clinical Verdict &amp; Risks</th>
             </tr>
           </thead>
           <tbody id="recTableBody">
@@ -299,121 +400,175 @@
       </section>
     </div>
   </main>
-
   <script>
-async function fetchWithTimeout(url, options = {}, timeoutMs = 8000) {
-const controller = new AbortController();
-const timer = setTimeout(() => controller.abort(), timeoutMs);
-try {
-return await fetch(url, { ...options, signal: controller.signal });
-} finally {
-clearTimeout(timer);
-}
-}
-async function init() {
-const badge = document.getElementById('statusBadge');
-try {
-const hRes = await fetchWithTimeout('/api/health');
-if (!hRes.ok) throw new Error('Health HTTP ' + hRes.status);
-const health = await hRes.json();
-badge.textContent = 'Online • ' + health.device.toUpperCase() + ' • Dual Synergy + Safety Active';
-const mRes = await fetchWithTimeout('/api/options');
-if (!mRes.ok) throw new Error('Options HTTP ' + mRes.status);
-const meta = await mRes.json();
-const cellSel = document.getElementById('cellSelect');
-const dASel = document.getElementById('drugASelect');
-const dBSel = document.getElementById('drugBSelect');
-meta.cells.forEach(c => {
-const opt = new Option(c.name + ' (' + c.tissue + ') — ' + c.depmap_id, c.id);
-if (c.name === 'MCF7') opt.selected = true;
-cellSel.add(opt);
-});
-meta.drugs.forEach((d, idx) => {
-dASel.add(new Option(d.name, d.id));
-const optB = new Option(d.name, d.id);
-if (idx === 1) optB.selected = true;
-dBSel.add(optB);
-});
-} catch (err) {
-badge.textContent = 'Offline — Start Uvicorn in Terminal';
-badge.className = 'badge tier-danger';
-document.getElementById('pairSubtitle').textContent = 'Error: ' + err.message;
-}
-}
-function updateBars(s, ds, drs) {
-document.getElementById('barStruct').style.width = (s * 100).toFixed(1) + '%';
-document.getElementById('valStruct').textContent = (s * 100).toFixed(1) + '%';
-document.getElementById('barDS').style.width = (ds * 100).toFixed(1) + '%';
-document.getElementById('valDS').textContent = (ds * 100).toFixed(1) + '%';
-document.getElementById('barDRS').style.width = (drs * 100).toFixed(1) + '%';
-document.getElementById('valDRS').textContent = (drs * 100).toFixed(1) + '%';
-}
-async function predictPair() {
-try {
-const payload = {
-drug_a_id: parseInt(document.getElementById('drugASelect').value),
-drug_b_id: parseInt(document.getElementById('drugBSelect').value),
-cell_id: parseInt(document.getElementById('cellSelect').value)
-};
-const res = await fetch('/api/predict', {
-method: 'POST',
-headers: { 'Content-Type': 'application/json' },
-body: JSON.stringify(payload)
-});
-const data = await res.json();
-if (!res.ok) { alert(JSON.stringify(data.detail)); return; }
-document.getElementById('pairSubtitle').textContent = data.drug_a.name + ' + ' + data.drug_b.name + ' in ' + data.cell_line.name;
-document.getElementById('scoreDisplay').textContent = data.synergy_score.toFixed(2);
-document.getElementById('synSub').textContent = data.classification;
-document.getElementById('riskDisplay').textContent = data.safety.risk_percent.toFixed(1) + '%';
-document.getElementById('riskSub').textContent = data.safety.status;
-const banner = document.getElementById('verdictBanner');
-banner.className = 'verdict-banner tier-' + data.clinical_decision.tier;
-banner.textContent = data.clinical_decision.verdict + ' — ' + data.clinical_decision.action;
-const g = data.gate_weights;
-updateBars(g.structure, g.drug_signature_ds, g.resistance_signature_drs);
-} catch (err) {
-alert('Prediction failed: ' + err.message);
-}
-}
-async function recommendTop() {
-try {
-const cell_id = parseInt(document.getElementById('cellSelect').value);
-const safe_only = document.getElementById('safeOnlyCheck').checked;
-const res = await fetch('/api/recommend', {
-method: 'POST',
-headers: { 'Content-Type': 'application/json' },
-body: JSON.stringify({ cell_id, top_k: 10, safe_only })
-});
-const data = await res.json();
-if (!res.ok) { alert(JSON.stringify(data.detail)); return; }
-document.getElementById('recCellLabel').textContent = data.cell_line.name + (safe_only ? ' (Safe Filtered)' : ' (All Pairs)');
-const tbody = document.getElementById('recTableBody');
-tbody.innerHTML = '';
-data.recommendations.forEach(r => {
-const tr = tbody.insertRow();
-const cRank = tr.insertCell();
-cRank.className = 'rank-cell';
-cRank.textContent = '#' + r.rank;
-const cDrugA = tr.insertCell();
-cDrugA.textContent = r.drug_a;
-const cDrugB = tr.insertCell();
-cDrugB.textContent = r.drug_b;
-const cScore = tr.insertCell();
-cScore.className = 'score-cell';
-cScore.textContent = r.synergy_score.toFixed(2);
-const cRisk = tr.insertCell();
-cRisk.textContent = r.risk_percent.toFixed(1) + '%';
-const cVerdict = tr.insertCell();
-const pill = document.createElement('span');
-pill.className = 'pill tier-' + r.clinical_tier;
-pill.textContent = r.clinical_verdict;
-cVerdict.appendChild(pill);
-});
-} catch (err) {
-alert('Screening failed: ' + err.message);
-}
-}
-init();
+    async function fetchWithTimeout(url, options = {}, timeoutMs = 8000) {
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), timeoutMs);
+      try {
+        return await fetch(url, { ...options, signal: controller.signal });
+      } finally {
+        clearTimeout(timer);
+      }
+    }
+
+    async function init() {
+      const badge = document.getElementById('statusBadge');
+      try {
+        const hRes = await fetchWithTimeout('/api/health');
+        if (!hRes.ok) throw new Error('Health HTTP ' + hRes.status);
+        const health = await hRes.json();
+        badge.textContent = 'Online • ' + health.device.toUpperCase() + ' • Dual Synergy + Safety Active';
+
+        const mRes = await fetchWithTimeout('/api/options');
+        if (!mRes.ok) throw new Error('Options HTTP ' + mRes.status);
+        const meta = await mRes.json();
+
+        const cellSel = document.getElementById('cellSelect');
+        const dASel = document.getElementById('drugASelect');
+        const dBSel = document.getElementById('drugBSelect');
+
+        meta.cells.forEach(c => {
+          const opt = new Option(c.name + ' (' + c.tissue + ') — ' + c.depmap_id, c.id);
+          if (c.name === 'MCF7') opt.selected = true;
+          cellSel.add(opt);
+        });
+
+        meta.drugs.forEach((d, idx) => {
+          dASel.add(new Option(d.name, d.id));
+          const optB = new Option(d.name, d.id);
+          if (idx === 1) optB.selected = true;
+          dBSel.add(optB);
+        });
+      } catch (err) {
+        badge.textContent = 'Offline — Start Uvicorn in Terminal';
+        badge.className = 'badge tier-danger';
+        document.getElementById('pairSubtitle').textContent = 'Error: ' + err.message;
+      }
+    }
+
+    function updateBars(s, ds, drs) {
+      document.getElementById('barStruct').style.width = (s * 100).toFixed(1) + '%';
+      document.getElementById('valStruct').textContent = (s * 100).toFixed(1) + '%';
+      document.getElementById('barDS').style.width = (ds * 100).toFixed(1) + '%';
+      document.getElementById('valDS').textContent = (ds * 100).toFixed(1) + '%';
+      document.getElementById('barDRS').style.width = (drs * 100).toFixed(1) + '%';
+      document.getElementById('valDRS').textContent = (drs * 100).toFixed(1) + '%';
+    }
+
+    function renderSideEffects(se) {
+      const panel = document.getElementById('sideEffectsPanel');
+      const tagsDiv = document.getElementById('seTags');
+      const sourceSpan = document.getElementById('seSource');
+
+      if (!se || !se.combined || se.combined.length === 0) {
+        panel.style.display = 'none';
+        return;
+      }
+
+      panel.style.display = 'block';
+      sourceSpan.textContent = se.source || '';
+      tagsDiv.innerHTML = '';
+
+      const overlapSet = new Set((se.overlapping || []).map(x => x.toLowerCase()));
+      se.combined.forEach(term => {
+        const span = document.createElement('span');
+        const isOverlap = overlapSet.has(term.toLowerCase());
+        span.className = isOverlap ? 'se-tag se-tag-overlap' : 'se-tag';
+        span.textContent = isOverlap ? '⚠ Shared: ' + term : term;
+        tagsDiv.appendChild(span);
+      });
+    }
+
+    async function predictPair() {
+      try {
+        const payload = {
+          drug_a_id: parseInt(document.getElementById('drugASelect').value),
+          drug_b_id: parseInt(document.getElementById('drugBSelect').value),
+          cell_id: parseInt(document.getElementById('cellSelect').value)
+        };
+        const res = await fetch('/api/predict', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+        const data = await res.json();
+        if (!res.ok) { alert(JSON.stringify(data.detail)); return; }
+
+        document.getElementById('pairSubtitle').textContent = data.drug_a.name + ' + ' + data.drug_b.name + ' in ' + data.cell_line.name;
+        document.getElementById('scoreDisplay').textContent = data.synergy_score.toFixed(2);
+        document.getElementById('synSub').textContent = data.classification;
+
+        document.getElementById('riskDisplay').textContent = data.safety.risk_percent.toFixed(1) + '%';
+        document.getElementById('riskSub').textContent = data.safety.status;
+
+        const banner = document.getElementById('verdictBanner');
+        banner.className = 'verdict-banner tier-' + data.clinical_decision.tier;
+        banner.textContent = data.clinical_decision.verdict + ' — ' + data.clinical_decision.action;
+
+        renderSideEffects(data.side_effects);
+
+        const g = data.gate_weights;
+        updateBars(g.structure, g.drug_signature_ds, g.resistance_signature_drs);
+      } catch (err) {
+        alert('Prediction failed: ' + err.message);
+      }
+    }
+
+    async function recommendTop() {
+      try {
+        const cell_id = parseInt(document.getElementById('cellSelect').value);
+        const safe_only = document.getElementById('safeOnlyCheck').checked;
+        const res = await fetch('/api/recommend', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ cell_id, top_k: 10, safe_only })
+        });
+        const data = await res.json();
+        if (!res.ok) { alert(JSON.stringify(data.detail)); return; }
+
+        document.getElementById('recCellLabel').textContent = data.cell_line.name + (safe_only ? ' (Safe Filtered)' : ' (All Pairs)');
+        const tbody = document.getElementById('recTableBody');
+        tbody.innerHTML = '';
+
+        data.recommendations.forEach(r => {
+          const tr = tbody.insertRow();
+
+          const cRank = tr.insertCell();
+          cRank.className = 'rank-cell';
+          cRank.textContent = '#' + r.rank;
+
+          const cDrugA = tr.insertCell();
+          cDrugA.textContent = r.drug_a;
+
+          const cDrugB = tr.insertCell();
+          cDrugB.textContent = r.drug_b;
+
+          const cScore = tr.insertCell();
+          cScore.className = 'score-cell';
+          cScore.textContent = r.synergy_score.toFixed(2);
+
+          const cRisk = tr.insertCell();
+          cRisk.textContent = r.risk_percent.toFixed(1) + '%';
+
+          const cVerdict = tr.insertCell();
+          const pill = document.createElement('span');
+          pill.className = 'pill tier-' + r.clinical_tier;
+          pill.textContent = r.clinical_verdict;
+          cVerdict.appendChild(pill);
+
+          if (r.top_side_effects && r.top_side_effects.length > 0) {
+            const seDiv = document.createElement('div');
+            seDiv.className = 'se-mini';
+            seDiv.textContent = 'Risks: ' + r.top_side_effects.join(', ');
+            cVerdict.appendChild(seDiv);
+          }
+        });
+      } catch (err) {
+        alert('Screening failed: ' + err.message);
+      }
+    }
+
+    init();
   </script>
-</body> 
+</body>
+</html>

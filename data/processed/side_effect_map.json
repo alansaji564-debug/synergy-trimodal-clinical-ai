@@ -1,0 +1,783 @@
+{
+  "pralatrexate": {
+    "name": "Pralatrexate",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "erlotinib": {
+    "name": "Erlotinib",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound03ccc1ccccooc": {
+    "name": "Compound-03 (C=C(c1ccc(C(=O)O)c...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound04cccc1csccn1c1": {
+    "name": "Compound-04 (CC(=Cc1csc(C)n1)C1...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound05cconc1ccccn2c": {
+    "name": "Compound-05 (CC(=O)Nc1cccc(-n2c...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound06ccooc1coc2c": {
+    "name": "Compound-06 (CC(=O)OC1C(=O)C2(C...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "palbociclib": {
+    "name": "Palbociclib",
+    "source": "Clinical Trial Profile",
+    "reactions": [
+      "Neutropenia",
+      "Leukopenia",
+      "Fatigue",
+      "QT Prolongation"
+    ]
+  },
+  "compound08ccccnc1cccn2": {
+    "name": "Compound-08 (CC(C)(C#N)c1cc(Cn2...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound09cccc1ccc2nnc": {
+    "name": "Compound-09 (CC(C)C1=CC(=C2NNC(...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound10cccccncoccc": {
+    "name": "Compound-10 (CC(C)CC(NC(=O)C(CC...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "bortezomib": {
+    "name": "Bortezomib",
+    "source": "Clinical Trial Profile",
+    "reactions": [
+      "Peripheral Neuropathy",
+      "Thrombocytopenia",
+      "Neutropenia",
+      "Fatigue"
+    ]
+  },
+  "compound12ccccn1cnc2cnnc": {
+    "name": "Compound-12 (CC(C)Cn1cnc2c(N)nc...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "crizotinib": {
+    "name": "Crizotinib",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound14cc1conc2cccf": {
+    "name": "Compound-14 (CC1(C(=O)Nc2ccc(F)...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound15cc1ccccc2ccccl": {
+    "name": "Compound-15 (CC1(C)CCC(c2ccc(Cl...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound16cc1coc2ccc3cc2n": {
+    "name": "Compound-16 (CC1(COc2ccc3c(c2)n...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "miransertib": {
+    "name": "Miransertib",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound18cccccnoconc": {
+    "name": "Compound-18 (CCC(CC#N)OC(=O)NC(...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "idelalisib": {
+    "name": "Idelalisib",
+    "source": "Clinical Trial Profile",
+    "reactions": [
+      "Hyperglycemia",
+      "Rash",
+      "Diarrhea",
+      "Hepatotoxicity"
+    ]
+  },
+  "compound20ccc1ocoocc2c1": {
+    "name": "Compound-20 (CCC1(O)C(=O)OCc2c1...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound21ccc1ocoocc2c1": {
+    "name": "Compound-21 (CCC1(O)C(=O)OCc2c1...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound22ccc1occ2cnccc3c": {
+    "name": "Compound-22 (CCC1(O)CC2CN(CCc3c...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound23ccc1occ2cnccc3c": {
+    "name": "Compound-23 (CCC1(O)CC2CN(CCc3c...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound24ccc1cc2cnc1cc1c": {
+    "name": "Compound-24 (CCC1=CC2CN(C1)Cc1c...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound25cccccccccccc1co": {
+    "name": "Compound-25 (CCCCCCCCCCCC1=C(O)...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "vemurafenib": {
+    "name": "Vemurafenib",
+    "source": "Clinical Trial Profile",
+    "reactions": [
+      "Pyrexia",
+      "Arthralgia",
+      "Photosensitivity",
+      "QT Prolongation"
+    ]
+  },
+  "compound27cccsoonc1ccc": {
+    "name": "Compound-27 (CCCS(=O)(=O)Nc1ccc...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound28ccncccssscs": {
+    "name": "Compound-28 (CCN(CC)C(=S)SSC(=S...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound29cncnnc1ncnc1c": {
+    "name": "Compound-29 (CN(C)NN=C1N=CN=C1C...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound30cncc1cnc2ncnnc": {
+    "name": "Compound-30 (CN(Cc1cnc2nc(N)nc(...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "elesclomol": {
+    "name": "Elesclomol",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound32cn1ccnccoc2ccoc3": {
+    "name": "Compound-32 (CN1CCN(CCOc2cc(OC3...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound33cn1ccnc2ccc3cc2": {
+    "name": "Compound-33 (CN1CCN(c2ccc3c(c2)...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "sorafenib": {
+    "name": "Sorafenib",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound35cococ1ccc2cc1": {
+    "name": "Compound-35 (COC(=O)c1ccc2c(c1)...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound36coc1coc2ccoc": {
+    "name": "Compound-36 (COC1C(=O)C2(C)C(OC...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound37coc1cc2cnc3cccbr": {
+    "name": "Compound-37 (COc1cc2c(Nc3ccc(Br...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound38coc1cc2coc3ccc4n": {
+    "name": "Compound-38 (COc1cc2c(Oc3ccc4[n...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound39coc1cc2ccocc1oc": {
+    "name": "Compound-39 (COc1cc2c(c(OC)c1OC...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "cabozantinib": {
+    "name": "Cabozantinib",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound41coc1cc2ncccoc3ccc": {
+    "name": "Compound-41 (COc1cc2nccc(Oc3ccc...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "gefitinib": {
+    "name": "Gefitinib",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound43coc1cccc2cc3cc": {
+    "name": "Compound-43 (COc1ccc(-c2cc3c(C)...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "azd8055": {
+    "name": "AZD8055",
+    "source": "Clinical Trial Profile",
+    "reactions": [
+      "Stomatitis",
+      "Hyperglycemia",
+      "Pneumonitis",
+      "Fatigue"
+    ]
+  },
+  "compound45coc1ncnnc2c1ncn2": {
+    "name": "Compound-45 (COc1nc(N)nc2c1ncn2...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "lapatinib": {
+    "name": "Lapatinib",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound47csoooccccos": {
+    "name": "Compound-47 (CS(=O)(=O)OCCCCOS(...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound48csooc1cccc": {
+    "name": "Compound-48 (CS(=O)(=O)c1ccc(C(...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound49cch1cchcc": {
+    "name": "Compound-49 (C[C@H]1C[C@H](C)C(...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound50cc12ochcc": {
+    "name": "Compound-50 (C[C@]12O[C@H](C[C@...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound51cc1ccnc2ccn3ccn": {
+    "name": "Compound-51 (Cc1cc(Nc2cc(N3CCN(...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound52cc1cccconcccn": {
+    "name": "Compound-52 (Cc1ccc(C(=O)N(CCCN...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound53cc1cccconc2ccc": {
+    "name": "Compound-53 (Cc1ccc(C(=O)Nc2ccc...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "imatinib": {
+    "name": "Imatinib",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound55cc1cccnc2ncccnc": {
+    "name": "Compound-55 (Cc1ccc(Nc2nccc(N(C...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound56cc1ccccc2nhcc": {
+    "name": "Compound-56 (Cc1cccc(-c2[nH]c(C...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound57cc1cnc2ccnco": {
+    "name": "Compound-57 (Cc1cn(-c2cc(NC(=O)...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound58cc1cncc2cncnccn": {
+    "name": "Compound-58 (Cc1cnc(-c2cnc(NCCN...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "dasatinib": {
+    "name": "Dasatinib",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound60cn1cccccoonc2": {
+    "name": "Compound-60 (Cn1c(CCCC(=O)O)nc2...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound61cn1cnc2cfcnc3cc": {
+    "name": "Compound-61 (Cn1cnc2c(F)c(Nc3cc...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "tipifarnib": {
+    "name": "Tipifarnib",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound63cn1nnc2ccnonc": {
+    "name": "Compound-63 (Cn1nnc2c(C(N)=O)nc...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound64ncccc1cccc1n1cc": {
+    "name": "Compound-64 (N#CCC(C1CCCC1)n1cc...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound65ncc1ccccc2cccc": {
+    "name": "Compound-65 (N#Cc1ccc(C(c2ccc(C...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound66ncon1ccccco": {
+    "name": "Compound-66 (NC(=O)N1CCC(CC(=O)...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound67ncono": {
+    "name": "Compound-67 (NC(=O)NO...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound68ncoc1cccncn": {
+    "name": "Compound-68 (NC(=O)c1ccc(N(C(N)...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound69ncoc1ncfcnh": {
+    "name": "Compound-69 (NC(=O)c1nc(F)c[nH]...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "mk2206": {
+    "name": "MK-2206",
+    "source": "Clinical Trial Profile",
+    "reactions": [
+      "Hyperglycemia",
+      "Maculopapular Rash",
+      "Diarrhea",
+      "Nausea"
+    ]
+  },
+  "compound71nc1cccc2c1cnc1ccc": {
+    "name": "Compound-71 (Nc1cccc2c1CN(C1CCC...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound72nc1ccccc1ncoc1c": {
+    "name": "Compound-72 (Nc1ccccc1NC(=O)c1c...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound73nc1ccnc2occoco": {
+    "name": "Compound-73 (Nc1ccn(C2OC(CO)C(O...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound74nc1ncfnc2c1ncn2c": {
+    "name": "Compound-74 (Nc1nc(F)nc2c1ncn2C...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound75nc1ncnc2ccocco": {
+    "name": "Compound-75 (Nc1ncn(C2CC(O)C(CO...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "vorinostat": {
+    "name": "Vorinostat",
+    "source": "Clinical Trial Profile",
+    "reactions": [
+      "Thrombocytopenia",
+      "Fatigue",
+      "QT Prolongation",
+      "Diarrhea"
+    ]
+  },
+  "compound77ocnc1ccccclc1": {
+    "name": "Compound-77 (O=C(Nc1cccc(Cl)c1)...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound78ococ1cc2ccccn": {
+    "name": "Compound-78 (O=C(O)C1(Cc2cccc(N...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound79ococccc1cccnc": {
+    "name": "Compound-79 (O=C(O)CCCc1ccc(N(C...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound80occ1cccc2nnhc": {
+    "name": "Compound-80 (O=C(c1cc(Cc2n[nH]c...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound81occ1cccoccn2ccc": {
+    "name": "Compound-81 (O=C(c1ccc(OCCN2CCC...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound82oc1c2cocccoc2": {
+    "name": "Compound-82 (O=C1c2c(O)ccc(O)c2...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound83onnccclconcc": {
+    "name": "Compound-83 (O=NN(CCCl)C(=O)NCC...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound84op1nccclcccln": {
+    "name": "Compound-84 (O=P1(N(CCCl)CCCl)N...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "sb590885": {
+    "name": "SB-590885",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  },
+  "compound86oc1ccccc2ncn3cc": {
+    "name": "Compound-86 (Oc1cccc(-c2nc(N3CC...)",
+    "source": "Oncology Class Baseline",
+    "reactions": [
+      "Myelosuppression",
+      "Fatigue",
+      "Nausea"
+    ]
+  }
+}

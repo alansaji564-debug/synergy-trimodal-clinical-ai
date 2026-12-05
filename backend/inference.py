@@ -1,4 +1,5 @@
 import json
+import os
 import re
 import warnings
 import joblib
@@ -28,24 +29,24 @@ def get_clinical_verdict(synergy_score: float, risk_prob: float) -> dict:
         return {
             "verdict": "Optimal Candidate",
             "tier": "optimal",
-            "action": "High synergy with low predicted adverse-event risk; prioritize for validation."
+            "action": "High synergy with low predicted adverse-event risk; prioritize for validation.",
         }
     if is_synergistic and is_high_risk:
         return {
             "verdict": "Synergistic — Toxicity Warning",
             "tier": "warning",
-            "action": "Strong synergy predicted, but elevated side-effect risk requires dose adjustment."
+            "action": "Strong synergy predicted, but elevated side-effect risk requires dose adjustment.",
         }
     if not is_synergistic and not is_high_risk:
         return {
             "verdict": "Additive / Low Efficacy",
             "tier": "neutral",
-            "action": "Low toxicity risk, but combination does not exceed single-agent baseline."
+            "action": "Low toxicity risk, but combination does not exceed single-agent baseline.",
         }
     return {
         "verdict": "Contraindicated / Avoid",
         "tier": "danger",
-        "action": "Elevated adverse-event risk without synergistic benefit."
+        "action": "Elevated adverse-event risk without synergistic benefit.",
     }
 
 
@@ -60,6 +61,7 @@ class DualOncologyEngine:
         safety_ckpt: str = r"checkpoints\safety_pair_classifier.joblib",
         store_path: str = r"data\processed\trimodal_store.pt",
         meta_path: str = r"data\processed\metadata.json",
+        side_effect_path: str = r"data\processed\side_effect_map.json",
     ):
         self.device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
@@ -101,6 +103,12 @@ class DualOncologyEngine:
         self.drug_vocab = {_norm_key(cat): str(cat) for cat in list(ohe.categories_[0]) + list(ohe.categories_[1])}
         self.cell_vocab = {_norm_key(cat): str(cat) for cat in ohe.categories_[2]}
 
+        # 5. Load Specific Adverse-Event Phenotype Map
+        if os.path.exists(side_effect_path):
+            with open(side_effect_path, "r", encoding="utf-8") as f:
+                self.side_effect_map = json.load(f)
+        else:
+            self.side_effect_map = {}
     def _resolve_drug(self, name: str) -> str:
         s = str(name).strip()
         return self.drug_vocab.get(_norm_key(s), s)
@@ -108,6 +116,30 @@ class DualOncologyEngine:
     def _resolve_cell(self, name: str) -> str:
         s = str(name).strip()
         return self.cell_vocab.get(_norm_key(s), s)
+
+    def get_pair_side_effects(self, drug_a_name: str, drug_b_name: str) -> dict:
+        info_a = self.side_effect_map.get(_norm_key(drug_a_name), {})
+        info_b = self.side_effect_map.get(_norm_key(drug_b_name), {})
+        rx_a = info_a.get("reactions", [])
+        rx_b = info_b.get("reactions", [])
+
+        set_b = {r.lower() for r in rx_b}
+        overlapping = [r for r in rx_a if r.lower() in set_b]
+
+        seen = set()
+        combined = []
+        for r in overlapping + rx_a[:3] + rx_b[:3]:
+            if r.lower() not in seen:
+                seen.add(r.lower())
+                combined.append(r)
+
+        return {
+            "overlapping": overlapping,
+            "combined": combined[:5],
+            "drug_a_reactions": rx_a[:4],
+            "drug_b_reactions": rx_b[:4],
+            "source": f"{info_a.get('source', 'Clinical Profile')} / {info_b.get('source', 'Clinical Profile')}",
+        }
 
     def predict_safety_batch(self, pairs: list[tuple[str, str, str]]) -> list[float]:
         rows = []
@@ -141,6 +173,7 @@ class DualOncologyEngine:
         gates = gate_t[0].cpu().tolist()
         risk_prob = self.predict_safety_batch([(drug_a_name, drug_b_name, cell_name)])[0]
         decision = get_clinical_verdict(score, risk_prob)
+        side_effects = self.get_pair_side_effects(drug_a_name, drug_b_name)
 
         return {
             "synergy_score": round(score, 4),
@@ -156,6 +189,7 @@ class DualOncologyEngine:
                 "status": "High Risk" if risk_prob >= RISK_THRESHOLD else "Low Risk",
             },
             "clinical_decision": decision,
+            "side_effects": side_effects,
         }
 
     @torch.no_grad()
@@ -191,6 +225,7 @@ class DualOncologyEngine:
             if safe_only and r_prob >= RISK_THRESHOLD:
                 continue
             decision = get_clinical_verdict(score, r_prob)
+            se = self.get_pair_side_effects(da_name, db_name)
             results.append({
                 "rank": len(results) + 1,
                 "drug_a": da_name,
@@ -205,6 +240,7 @@ class DualOncologyEngine:
                 "risk_percent": round(r_prob * 100, 1),
                 "clinical_verdict": decision["verdict"],
                 "clinical_tier": decision["tier"],
+                "top_side_effects": se["combined"][:3],
             })
             if len(results) >= top_k:
                 break

@@ -29,28 +29,69 @@ Unlike conventional synergy models that optimize solely for efficacy using singl
 
 ## Repository Structure
 
-```text
-D:\synergy_trimodal\
-├── backend\
-│   ├── inference.py                  # DualOncologyEngine (GPU tri-modal synergy + calibrated safety)
-│   └── main.py                       # FastAPI REST endpoints & static dashboard server
-├── checkpoints\
-│   ├── trimodal_production.pt        # Trained FastTriModalSynergyNet weights
-│   └── safety_pair_classifier.joblib # Calibrated adverse-event pair classifier
-├── data\
-│   └── processed\
-│       ├── metadata.json             # Drug SMILES & DepMap cell line mappings
-│       └── trimodal_store.pt         # Precomputed tensor feature store
-├── experiments\
-│   ├── evaluate_combined_safety.py   # Full 3,655-pair x cell line clinical safety benchmark
-│   ├── clinical_safety_benchmark.csv # Cell-line-by-cell-line triage counts
-│   └── top_optimal_candidates.csv    # Top 3 safe & synergistic pairs per cell line
-├── frontend\
-│   └── index.html                    # Interactive single-pair & full-screen web dashboard
-└── models\
-    └── trimodal_net.py               # FastTriModalSynergyNet architecture definition
-```
-
+synergy_trimodal/
+├── backend/
+│   ├── inference.py                        # DualOncologyEngine (GPU tri-modal synergy + calibrated safety)
+│   └── main.py                             # FastAPI REST endpoints & static dashboard server
+├── checkpoints/
+│   ├── safety_pair_classifier.joblib       # Calibrated adverse-event pair classifier
+│   └── trimodal_production.pt              # Trained FastTriModalSynergyNet weights
+├── data/
+│   ├── processed/
+│   │   ├── splits/
+│   │   │   ├── AlmanacLINCS_PRISM.csv
+│   │   │   ├── drugcomb_clean.csv
+│   │   │   ├── DrugComb_LINCS_PRISM.csv
+│   │   │   ├── DrugCombDBLINCS_PRISM.csv
+│   │   │   ├── metadata.json
+│   │   │   ├── OncologyScreenLINCS_PRISM.csv
+│   │   │   └── OneillLINCS_PRISM.csv
+│   │   ├── side_effect_map.json
+│   │   ├── study_*.csv                     # 20 processed combination study datasets
+│   │   ├── trimodal_features.pt
+│   │   └── trimodal_store.pt
+│   └── raw/
+│       ├── github_drs/
+│       │   └── DrugCombinationPrediction_DRS-main/
+│       │       ├── data/                   # Normalized cell graphs & drug embeddings (.npy)
+│       │       ├── dbs/                    # Raw PRISM benchmark CSVs
+│       │       ├── models/                 # Baseline ML models & SynergyX reference architecture
+│       │       └── README.md
+│       ├── DrugComb_cell_line_identifiers.xlsx
+│       └── summary_v_1_5.csv
+├── experiments/
+│   ├── __init__.py
+│   ├── clinical_safety_benchmark.csv
+│   ├── cold_split_eval.py
+│   ├── evaluate_combined_safety.py
+│   ├── plot_results.py
+│   ├── predict_breast_cancer.py
+│   ├── run_experiments.py
+│   └── top_optimal_candidates.csv
+├── frontend/
+│   └── index.html                          # Static web dashboard UI
+├── models/
+│   ├── __init__.py
+│   └── trimodal_net.py                     # FastTriModalSynergyNet model architecture
+├── pipeline/
+│   ├── __init__.py
+│   ├── build_side_effect_map.py
+│   ├── export_production_model.py
+│   ├── resolve_all_drugs.py
+│   └── safety_adapter.py
+├── results/
+│   ├── benchmark_summary.csv
+│   ├── breast_cancer_top_pairs_named.csv
+│   ├── breast_cancer_top_pairs.csv
+│   ├── cold_split_summary.csv
+│   ├── fig1_ablation_mse.png
+│   └── fig2_gate_weights.png
+├── tests/
+│   └── test_api.py                         # FastAPI endpoint tests
+├── .gitignore
+├── .python-version
+├── README.md
+└── requirements.txt
 ---
 
 ## Quick Start
