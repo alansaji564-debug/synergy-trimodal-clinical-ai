@@ -1,3 +1,9 @@
+---
+title: Synergy Trimodal AI
+sdk: gradio
+app_file: app.py
+pinned: false
+---
 # Tri-Modal Oncology Synergy & Clinical Safety AI
 
 An end-to-end precision oncology decision-support platform that jointly predicts **anti-cancer drug combination efficacy (`S-Score`)** and **adverse-event toxicity risk (`Risk %`)** across **3,655 drug pairs per cancer cell line**.
